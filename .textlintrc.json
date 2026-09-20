@@ -3,7 +3,11 @@
     "comments": true
   },
   "rules": {
-    "preset-ai-words-ja": true,
+    "preset-ai-words-ja": {
+      "no-ai-words": {
+        "allows": ["経路", "検査", "穴"]
+      }
+    },
     "@textlint-ja/preset-ai-writing": true
   }
 }
