@@ -33,6 +33,8 @@
 
 ## ブラウザで読む
 
+[GitHub Pagesの読書版](https://shunniita.github.io/math-traverse/)から、インストールなしで全巻を読めます。`main` を更新すると、GitHub Actionsが読書版を生成・検査して公開します。プルリクエストでは生成・検査だけを行います。
+
 `npm run build:reader` で、全112章を収録した [HTML読書版](build/数学縦走.html) を生成できます。
 初回は `npm ci` で依存パッケージをインストールしてください。WindowsのPowerShellで `npm` が実行できない場合は `npm.cmd` を使います。
 
