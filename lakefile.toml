@@ -1,0 +1,38 @@
+name = "math-traverse"
+defaultTargets = ["MathTraverse"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "89cf8dfb1c1dc901be710dc9a08a3494086b83f1"
+
+[[lean_lib]]
+name = "MathTraverse"
+srcDir = "lean"
+roots = [
+  "Logic", "SetsAndMaps",
+  "NaturalNumbers", "NaturalArithmetic", "NaturalDivision", "NaturalRadix",
+  "NaturalRatio", "Fractions", "DecimalExpansion", "Integers", "SignedFractions", "Irrationality", "RealNumbers",
+  "Primes", "Diophantine", "IntegerTechniques", "FermatExponents", "ComplexPairs", "ComplexPolar",
+  "Geometry", "CoordinateGeometry", "RealGeometry", "ModelAngles",
+  "ParallelAngles", "CircleGeometry", "PlaneArea", "TriangleGeometry", "ConicGeometry", "QuaternionRotations",
+  "ClassicalGeometry", "CircleInversion", "ParametricCurves", "SpatialGeometry", "NonEuclideanGeometry", "GeometricVectors",
+  "GeometricConstructions", "ConstructiblePoints", "SquareRootCoordinates", "ConstructibleArithmetic", "RegularPolygons",
+  "FunctionGraphs", "Quadratics", "PolynomialEquations", "FunctionalEquations", "Dalembert", "ElementaryFunctions",
+  "Sequences", "Limits", "FunctionLimits",
+  "DecimalReals",
+  "DecimalCompleteness", "DecimalArithmetic",
+  "ArcLength", "GeometricSine", "ArcComparison", "SineLimit",
+  "Series", "SeriesRearrangement", "Basel", "Derivatives", "TrigDerivatives", "DifferentiationRules",
+  "Exponential", "IntegralCalculus", "LimitTechniques", "IntegrationTechniques", "TaylorSeries",
+  "DifferentialEquations", "MultivariableCalculus",
+  "Euler", "ComplexAnalysis",
+  "Counting", "FiniteProbability", "FiniteExpectation", "CountingTechniques", "ProbabilityDistributions", "ProbabilityLimitLaws",
+  "ProbabilityRecurrences", "DescriptiveStatistics", "StatisticalInference",
+  "LinearAlgebraCore", "MatrixEquations", "PlanarTransforms", "OrthogonalGeometry", "FourierSeries", "VectorCalculus", "SurfaceStokes",
+  "GroupTheoryCore", "SlidingParity",
+  "FieldExtensions", "QuadraticGalois", "RadicalObstructions", "CategoricalStructures",
+  "BooleanCircuits", "DiscreteComputing", "AlgorithmComplexity", "TwoSat", "FloatingPointRounding",
+  "RsaArithmetic", "RandomizedMethods", "ProofExamples", "Transcendence", "ProofAudit",
+]
+moreLeanArgs = ["-DwarningAsError=true"]

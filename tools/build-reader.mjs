@@ -36,6 +36,7 @@ for (const name of ['PROOF_AUDIT.md', 'PROOF_SKELETON.md', 'REVISION_AUDIT.md'])
 for (const [i, name] of ['数学書_全巻目次案.md', 'コラム・小ネタ案.md', '引き継ぎ資料.md', 'README.md'].entries()) {
   addDocument(name, `reference-${i}`);
 }
+addDocument('lean/README.md', 'lean-verification');
 const bySource = new Map(documents.map(doc => [doc.source, doc]));
 const chapters = documents.filter(doc => doc.chapter);
 
@@ -85,6 +86,10 @@ for (const doc of documents) {
 }
 
 const brokenLinks = [];
+const downloads = new Map([
+  ['.json', { prefix: '原稿/', mediaType: 'application/json' }],
+  ['.lean', { prefix: 'lean/', mediaType: 'text/plain;charset=utf-8' }],
+]);
 function rewriteLinks(tokens, doc) {
   for (const token of tokens) {
     if (token.type === 'link_open') {
@@ -93,6 +98,7 @@ function rewriteLinks(tokens, doc) {
         const [rawPath, rawFragment] = decodeURIComponent(href).split('#');
         const source = rawPath ? path.posix.normalize(path.posix.join(path.posix.dirname(doc.source), rawPath)) : doc.source;
         const target = bySource.get(source);
+        const download = downloads.get(path.posix.extname(source));
         if (target) {
           let id = target.id;
           if (rawFragment) {
@@ -103,8 +109,8 @@ function rewriteLinks(tokens, doc) {
           token.attrSet('href', `#${id}`);
         } else if (source === 'build/数学縦走.html') {
           token.attrSet('href', '#home');
-        } else if (source.startsWith('原稿/') && source.endsWith('.json') && fs.existsSync(path.join(root, source))) {
-          token.attrSet('href', `data:application/json;base64,${Buffer.from(read(source)).toString('base64')}`);
+        } else if (download && source.startsWith(download.prefix) && fs.existsSync(path.join(root, source))) {
+          token.attrSet('href', `data:${download.mediaType};base64,${Buffer.from(read(source)).toString('base64')}`);
           token.attrSet('download', path.posix.basename(source));
         } else {
           brokenLinks.push({ source: doc.source, href });
