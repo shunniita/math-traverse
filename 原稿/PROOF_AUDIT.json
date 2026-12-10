@@ -1,14 +1,95 @@
 {
+  "foundation_audit": {
+    "verdict": "PASS",
+    "targets": [
+      "1巻 定理9.5",
+      "2巻 定理3.11",
+      "5巻 補題8.4・定理8.5、e の一意性、対数の微分"
+    ],
+    "rounds": 3,
+    "reviewer": {
+      "mode": "independent-agent",
+      "model": "gpt-6.1-sol",
+      "fresh_context": true
+    },
+    "generated_at": "2026-12-10T10:46:46Z",
+    "hash_encoding": "UTF-8, LF",
+    "audited_input_hashes": {
+      "0巻/04_自然数.md": "sha256:cf321b7b2e2c6674f7b2bdae1a8fccae703cc076af9b2bc3715b877b59889114",
+      "1巻/04_掛け算.md": "sha256:bf42cf36891c1fc00c0453f88ed802b2c6203d4dd060b24f577b64d48bcb7657",
+      "1巻/05_割り算.md": "sha256:1dd53c9498bbd48ec6f8fe0e68a21791565fcbe53ed1263b5498511c553571ee",
+      "1巻/07_分数と小数.md": "sha256:2bf9e495225c932fd3ba0ed71278ec41674600e3d78ef95241558f7cb8efa9dc",
+      "1巻/08_負の数.md": "sha256:34c8d86ebad1c2f80293489cd8530739642c19b8b682a6ffc8020c89107926d9",
+      "1巻/09_無理数と実数.md": "sha256:6ea66ec365ff552c2d8b9081324c6445a16471943d827ca1c1c76f2de7811365",
+      "2巻/01_図形のはじまり.md": "sha256:2335e0a74d903fa006f5eae719efeaebbbf3386af27938b2a2a6f6eb55a32757",
+      "2巻/02_角と平行線.md": "sha256:87a94f1bad8a1e62a2654ad1da1bb1950526cda59471a8f1aabb8adf414c8610",
+      "2巻/03_三角形.md": "sha256:806c7b2532f248135d77f82e3f6cfe8e3748b15e71b78fbe48c7213850959cae",
+      "4巻/05_指数関数.md": "sha256:a6c15faa07c9d1a52983aaa763510d0a07d16962f29e0e4d90802653dec99f66",
+      "4巻/06_対数関数.md": "sha256:3d2ff482d55403cfbb25c7ea5d49368b79002008bb04143dc81a0ac22ebe948e",
+      "5巻/03_極限.md": "sha256:9430d303823b31453a8617add7166c5e5177388c562e2aa834f3d2416d8d53cf",
+      "5巻/04_関数の極限と連続性.md": "sha256:8ddbc946f230642e78581e00edbc36923e86b83b111bdfc54a638f735740a8a9",
+      "5巻/07_微分.md": "sha256:d7fe8d6e4fc8302fb87d227dcbdd5bd3d7c9bbd785d3818487f8833c1867d34e",
+      "5巻/08_いろいろな関数の微分.md": "sha256:36d7f236da031786bcc3053c477f126ec22841a5ba16d35ad561c5ced57a6e36",
+      "5巻/09_eの正体.md": "sha256:d43f2ba3e89f16e16efb440bd8020f94ea8371f11ae2b1cd03fa073d599c92d9"
+    },
+    "issues": [
+      {
+        "id": "D1",
+        "description": "非負の元・整数部分・末尾9の桁比較",
+        "status": "closed"
+      },
+      {
+        "id": "D2",
+        "description": "負の集合の上限への帰着",
+        "status": "closed"
+      },
+      {
+        "id": "P1",
+        "description": "平行線の内部交点と順序",
+        "status": "closed"
+      },
+      {
+        "id": "X1",
+        "description": "有理数比から一般の刻み幅への極限と下限",
+        "status": "closed"
+      },
+      {
+        "id": "X2",
+        "description": "正の指数による底の変換と逆数による拡張",
+        "status": "closed"
+      },
+      {
+        "id": "X3",
+        "description": "対数の微分が引用する逆関数の連続性",
+        "status": "closed"
+      }
+    ]
+  },
   "audit_skill": "proof-checker",
-  "verdict": "WARN",
-  "reason_code": "minor_gaps",
-  "summary": "面積非依存の循環切断とオイラーの等式までの導出鎖は独立レビュー2体を通過(FATAL/CRITICALは全て修復・閉包確認済み)。残存は未執筆章への明示的依存のみ。",
+  "verdict": "PASS",
+  "reason_code": "all_obligations_discharged",
+  "summary": "面積非依存の循環切断とオイラーの等式までの導出鎖は独立レビュー2体を通過(FATAL/CRITICALは全て修復・閉包確認済み)。12月の回帰監査で中間章の証明とA7の面積非依存を確認。対象は背骨の導出鎖。",
   "scope": {
     "paper_root": "原稿",
     "review_only": false,
     "options": []
   },
+  "last_reviewed": "2026-12-10",
+  "regression_reviewer_mode": "single-agent",
+  "hash_encoding": "UTF-8, LF",
   "audited_input_hashes": {
+    "5巻/05_弧長とπ.md": "sha256:96b1cff77f599dd2d3937d7d16c2439a0e1f22d2a1fece2e21c12e3b618febda",
+    "4巻/11_オイラーの公式と等式.md": "sha256:f371fcb4dc174f9b040baa19b245448ece1f98cde983e5887e887f04fabfe6eb",
+    "5巻/04_関数の極限と連続性.md": "sha256:8ddbc946f230642e78581e00edbc36923e86b83b111bdfc54a638f735740a8a9",
+    "5巻/14_関数列の収束とテイラー展開.md": "sha256:fd0c184a98077f601fc429258d55f5ae35eec22eabc3ea123e15ce432cf92111",
+    "4巻/10_複素関数への入口.md": "sha256:c988c498db7c587876a2552c68d8596c704cfd1a4bd16e0c8fd1da262d73c020",
+    "2巻/07_三角比.md": "sha256:a2c05ff51087a7839a1f949bb8ecd5f663a23f628a01959c7fa441e67abaca6a",
+    "4巻/07_三角関数.md": "sha256:36559fda0cbd747d03310daf004dc9e1dbd69a31c97d710ac46aae2cefc3687d",
+    "4巻/09_関数を多項式で近似する.md": "sha256:be933d44539f90c21ecbb6d440a45b53d69948dfe1042a6ef15dd14a0074b511",
+    "2巻/03_三角形.md": "sha256:806c7b2532f248135d77f82e3f6cfe8e3748b15e71b78fbe48c7213850959cae",
+    "5巻/08_いろいろな関数の微分.md": "sha256:36d7f236da031786bcc3053c477f126ec22841a5ba16d35ad561c5ced57a6e36"
+  },
+  "august_input_hashes": {
     "5巻/05_弧長とπ.md": "sha256:54f72f893230fb37764640d3033205d1c8df6f42286b7d028cf217f1d8993c0e",
     "4巻/11_オイラーの公式と等式.md": "sha256:91b6162d598dd64d6fea8042ead7d75ba4b0903a63d0d018d726bf53594e7eab",
     "5巻/04_関数の極限と連続性.md": "sha256:9008cb60a3e3660d72d5b7029d1f3142fc0d8e15927f520f487d1e9c6cd61115",
@@ -41,11 +122,11 @@
         "category": "HIDDEN_ASSUMPTION",
         "location": "5巻/05_弧長とπ.md:92",
         "statement": "「面積はどこにもいない」は2巻3章(未執筆)の角の二等分線定理の証明方法に依存する",
-        "note": "目次2巻3章5節に「証明は相似で行う(面積比不可)」の設計制約を記録して緩和。2巻3章執筆時に照合が必要。",
-        "counterexample": {"status": "candidate", "note": "2巻3章が面積比証明を採った場合のみ顕在化"},
+        "note": "2巻3章の定理3.15は平行線と基本比例定理3.11で証明し、3.11は合同と有理数の稠密性で証明する。",
+        "counterexample": {"status": "none", "note": "現行の証明で面積比を使わないことを確認"},
         "affects": [],
         "repair_strategy": "ADD_REFERENCE",
-        "resolution": "accepted-risk"
+        "resolution": "fixed"
       },
       {"id": "A1", "status": "INVALID", "impact": "GLOBAL", "severity": "FATAL", "category": "CIRCULAR_DEPENDENCY", "location": "5巻/05_弧長とπ.md:64", "statement": "P(x)の存在根拠が5.5に前方参照され、5.5がP(x)に依存", "note": "補題3を5.2へ切り出しP(x)非依存化。閉包レビューで担保成立を確認。", "counterexample": {"status": "none", "note": ""}, "affects": ["5巻5章5.4-5.6", "4巻11章"], "repair_strategy": "ADD_DERIVATION", "resolution": "fixed"},
       {"id": "A3", "status": "UNJUSTIFIED", "impact": "GLOBAL", "severity": "CRITICAL", "category": "SCOPE_OVERCLAIM", "location": "5巻/05_弧長とπ.md:64", "statement": "sin/cosの構成が[0,π/2]止まりで一般角供給が未担保", "note": "鏡映+周期でℝへ拡張。閉包レビュー合格。", "counterexample": {"status": "none", "note": ""}, "affects": ["4巻7章", "5巻14章", "4巻11章"], "repair_strategy": "ADD_DERIVATION", "resolution": "fixed"},

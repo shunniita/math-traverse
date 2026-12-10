@@ -31,6 +31,22 @@
 | 9   | コンピューターと数学     | 計算可能性と P≠NP(境界線の巻)    |
 | EX  | 問題への向き合い方       | 武器庫という思想/不可能性の証明  |
 
+## Lean 4 で証明を検証する
+
+原稿の証明を章ごとに形式化しています。検証した範囲と、幾何の証明で仮定として置いた部分は [Lean 検証台帳](lean/README.md) に記録しています。
+
+[Lean の公式手順](https://lean-lang.org/install/) に従って Elan を入れ、リポジトリのルートで実行してください。Lean の版は `lean-toolchain`、mathlib とその依存先の版は `lake-manifest.json` で固定しています。
+
+```sh
+lean --version
+lake build
+node tools/audit-lean.mjs
+```
+
+`lake build` は登録済みの証明をまとめて検証し、未完成の証明などの警告もエラーとして扱います。初回は mathlib の取得とビルドに時間がかかります。`lake exe cache get` でビルド済みの mathlib を取得することもできます。
+
+`node tools/audit-lean.mjs` は定理の公理依存を点検します。あわせて、弧長からの円周率と三角関数の微分が既存の正弦・余弦の微分に依存していないこと、符号付き無限小数の上限の構成が実数の定義に依存していないことを確認します。
+
 ## ブラウザで読む
 
 [GitHub Pagesの読書版](https://shunniita.github.io/math-traverse/)から、インストールなしで全巻を読めます。`main` を更新すると、GitHub Actionsが読書版を生成・検査して公開します。プルリクエストでは生成・検査だけを行います。
