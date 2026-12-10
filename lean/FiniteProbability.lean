@@ -3,6 +3,7 @@ module
 public import Mathlib.Algebra.BigOperators.Field
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.Prod
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Tactic.Linarith
 
@@ -156,5 +157,18 @@ theorem die_independence_examples :
   have countOfThree : (evens ∩ atMostThree).card = 1 := by decide +revert
   norm_num [Distribution.Independent, uniform_prob, Fintype.card_fin, countEven, countTwo, countThree,
     countOfTwo, countOfThree]
+
+/-- The player chose door 1. The first coordinate labels the prize door (0,1,2);
+the second is the host's fair tie-break when the prize is behind door 1. -/
+theorem monty_hall_switch :
+    let outcomes := uniform (Fin 3 × Bool)
+    let switchWins := univ.filter (fun s : Fin 3 × Bool => s.1 ≠ 0)
+    let opensThird := univ.filter (fun s : Fin 3 × Bool => s.1 = 1 ∨ (s.1 = 0 ∧ s.2 = true))
+    outcomes.prob switchWins = 2 / 3 ∧ outcomes.cond switchWins opensThird = 2 / 3 := by
+  intro outcomes switchWins opensThird
+  have wins : switchWins.card = 4 := by decide +revert
+  have opened : opensThird.card = 3 := by decide +revert
+  have both : (switchWins ∩ opensThird).card = 2 := by decide +revert
+  norm_num [outcomes, Distribution.cond, uniform_prob, wins, opened, both]
 
 end MathTraverse.FiniteProbability

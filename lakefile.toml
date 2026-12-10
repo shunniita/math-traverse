@@ -31,7 +31,7 @@ roots = [
   "ProbabilityRecurrences", "DescriptiveStatistics", "StatisticalInference",
   "LinearAlgebraCore", "MatrixEquations", "PlanarTransforms", "OrthogonalGeometry", "FourierSeries", "VectorCalculus", "SurfaceStokes",
   "GroupTheoryCore", "SlidingParity",
-  "FieldExtensions", "QuadraticGalois", "RadicalObstructions", "CategoricalStructures",
+  "FieldExtensions", "JacobianCounterexample", "QuadraticGalois", "RadicalObstructions", "CategoricalStructures",
   "BooleanCircuits", "DiscreteComputing", "AlgorithmComplexity", "TwoSat", "FloatingPointRounding",
   "RsaArithmetic", "RandomizedMethods", "ProofExamples", "Transcendence", "ProofAudit",
 ]

@@ -1,6 +1,7 @@
 module
 
 public import DifferentiationRules
+public import Counterexamples.NowhereDifferentiable
 public import Mathlib.Analysis.Calculus.Taylor
 public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 public import Mathlib.Analysis.Normed.Group.FunctionSeries
@@ -168,5 +169,11 @@ theorem sine_three_tenths_approximation :
   have bound := sine_taylor_fifth_error (3 / 10)
   norm_num at bound ⊢
   exact bound.trans_lt (by norm_num)
+
+theorem weierstrass_example :
+    Continuous (NowhereDifferentiable.weierstrass 0.9 7) ∧
+      ∀ x, ¬DifferentiableAt ℝ (NowhereDifferentiable.weierstrass 0.9 7) x :=
+  ⟨(NowhereDifferentiable.uniformContinuous_weierstrass (by norm_num) _).continuous,
+   NowhereDifferentiable.not_differentiableAt_weierstrass_seven⟩
 
 end MathTraverse.TaylorSeries

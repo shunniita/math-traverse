@@ -1,14 +1,29 @@
 {
   "audit_skill": "proof-checker",
-  "verdict": "WARN",
-  "reason_code": "minor_gaps",
-  "summary": "面積非依存の循環切断とオイラーの等式までの導出鎖は独立レビュー2体を通過(FATAL/CRITICALは全て修復・閉包確認済み)。残存は未執筆章への明示的依存のみ。",
+  "verdict": "PASS",
+  "reason_code": "all_obligations_discharged",
+  "summary": "面積非依存の循環切断とオイラーの等式までの導出鎖は独立レビュー2体を通過(FATAL/CRITICALは全て修復・閉包確認済み)。12月の回帰監査で中間章の証明とA7の面積非依存を確認。対象は背骨の導出鎖。",
   "scope": {
     "paper_root": "原稿",
     "review_only": false,
     "options": []
   },
+  "last_reviewed": "2026-12-10",
+  "regression_reviewer_mode": "single-agent",
+  "hash_encoding": "UTF-8, LF",
   "audited_input_hashes": {
+    "5巻/05_弧長とπ.md": "sha256:96b1cff77f599dd2d3937d7d16c2439a0e1f22d2a1fece2e21c12e3b618febda",
+    "4巻/11_オイラーの公式と等式.md": "sha256:f5b07fc44d1297c7237d9ee1bff34df04f7774940e885b29bfe370ef9b62d313",
+    "5巻/04_関数の極限と連続性.md": "sha256:122ceac2d3a237a936f6aa67aaff7d5ed6446ad57e26b3e085d80375cd1248bf",
+    "5巻/14_関数列の収束とテイラー展開.md": "sha256:878fcd82924f63b33ce1200fae1ab90116e53cc7bc849ee9c3860d9af59a8d34",
+    "4巻/10_複素関数への入口.md": "sha256:c988c498db7c587876a2552c68d8596c704cfd1a4bd16e0c8fd1da262d73c020",
+    "2巻/07_三角比.md": "sha256:a2c05ff51087a7839a1f949bb8ecd5f663a23f628a01959c7fa441e67abaca6a",
+    "4巻/07_三角関数.md": "sha256:36559fda0cbd747d03310daf004dc9e1dbd69a31c97d710ac46aae2cefc3687d",
+    "4巻/09_関数を多項式で近似する.md": "sha256:be933d44539f90c21ecbb6d440a45b53d69948dfe1042a6ef15dd14a0074b511",
+    "2巻/03_三角形.md": "sha256:d7c142e167d3a2cb3cdb7a2acff6ad292754d7c96cd967dc324c23362a4612b9",
+    "5巻/08_いろいろな関数の微分.md": "sha256:b51e14eda594438461a6453d21a92f6701e7af701c6abb0aebd852d6ef2208ba"
+  },
+  "august_input_hashes": {
     "5巻/05_弧長とπ.md": "sha256:54f72f893230fb37764640d3033205d1c8df6f42286b7d028cf217f1d8993c0e",
     "4巻/11_オイラーの公式と等式.md": "sha256:91b6162d598dd64d6fea8042ead7d75ba4b0903a63d0d018d726bf53594e7eab",
     "5巻/04_関数の極限と連続性.md": "sha256:9008cb60a3e3660d72d5b7029d1f3142fc0d8e15927f520f487d1e9c6cd61115",
@@ -41,11 +56,11 @@
         "category": "HIDDEN_ASSUMPTION",
         "location": "5巻/05_弧長とπ.md:92",
         "statement": "「面積はどこにもいない」は2巻3章(未執筆)の角の二等分線定理の証明方法に依存する",
-        "note": "目次2巻3章5節に「証明は相似で行う(面積比不可)」の設計制約を記録して緩和。2巻3章執筆時に照合が必要。",
-        "counterexample": {"status": "candidate", "note": "2巻3章が面積比証明を採った場合のみ顕在化"},
+        "note": "2巻3章の定理3.15は平行線と基本比例定理3.11で証明し、3.11は合同と有理数の稠密性で証明する。",
+        "counterexample": {"status": "none", "note": "現行の証明で面積比を使わないことを確認"},
         "affects": [],
         "repair_strategy": "ADD_REFERENCE",
-        "resolution": "accepted-risk"
+        "resolution": "fixed"
       },
       {"id": "A1", "status": "INVALID", "impact": "GLOBAL", "severity": "FATAL", "category": "CIRCULAR_DEPENDENCY", "location": "5巻/05_弧長とπ.md:64", "statement": "P(x)の存在根拠が5.5に前方参照され、5.5がP(x)に依存", "note": "補題3を5.2へ切り出しP(x)非依存化。閉包レビューで担保成立を確認。", "counterexample": {"status": "none", "note": ""}, "affects": ["5巻5章5.4-5.6", "4巻11章"], "repair_strategy": "ADD_DERIVATION", "resolution": "fixed"},
       {"id": "A3", "status": "UNJUSTIFIED", "impact": "GLOBAL", "severity": "CRITICAL", "category": "SCOPE_OVERCLAIM", "location": "5巻/05_弧長とπ.md:64", "statement": "sin/cosの構成が[0,π/2]止まりで一般角供給が未担保", "note": "鏡映+周期でℝへ拡張。閉包レビュー合格。", "counterexample": {"status": "none", "note": ""}, "affects": ["4巻7章", "5巻14章", "4巻11章"], "repair_strategy": "ADD_DERIVATION", "resolution": "fixed"},

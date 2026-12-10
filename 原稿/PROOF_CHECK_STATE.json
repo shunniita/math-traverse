@@ -1,9 +1,11 @@
 {
-  "status": "WARN",
+  "status": "PASS",
   "rounds": 3,
-  "fixed_issue_ids": ["A1", "A2", "A3", "A4", "A5", "A6", "A8", "E1", "E2", "E3", "E4", "F1", "F2", "F3", "F4", "F5"],
-  "open_issue_ids": ["A7"],
+  "fixed_issue_ids": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "E1", "E2", "E3", "E4", "F1", "F2", "F3", "F4", "F5"],
+  "open_issue_ids": [],
   "counterexamples": {"attempted": 6, "verified": 0},
   "compilation": "verify_markdown_math.py --strict-warnings PASS (全8章) / toc_check.py PASS",
-  "generated_at": "2026-08-15T00:00:00Z"
+  "generated_at": "2026-08-15T00:00:00Z",
+  "last_reviewed": "2026-12-10",
+  "regression": "A7の参照元と背骨を現行原稿で照合。lake build と node tools/audit-lean.mjs に成功。"
 }

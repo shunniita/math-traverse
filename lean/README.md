@@ -56,7 +56,7 @@
 | [5巻1章 数列](../原稿/5巻/01_数列.md) | [Sequences.lean](Sequences.lean) | 等差・等比数列の一般項と和、整数・平方・立方の和と階差の望遠鏡和。部分分数に分ける有限和の例。添字は0から始める |
 | [5巻2章 数列の一般項の武器庫](../原稿/5巻/02_数列の一般項の武器庫.md) | [Sequences.lean](Sequences.lean) | §2.1 の不動点を使う一階漸化式、実数の異なる二根または零でない重根を持つ二階漸化式の一般項。フィボナッチの一般項と隣接項の比の極限 |
 | [5巻3章 極限](../原稿/5巻/03_極限.md) | [Limits.lean](Limits.lean) | ε-N による定義、定理3.1〜3.6 の一意性・有界性・演算・大小・はさみうち・単調収束、系3.7 の区間縮小、定理3.8〜3.9 の収束部分列とコーシー列 |
-| [5巻4章 関数の極限と連続性](../原稿/5巻/04_関数の極限と連続性.md) | [FunctionLimits.lean](FunctionLimits.lean) | ε-δ による定義と数列による特徴づけ、連続関数が収束を保つこと、二分した区間の縮小による中間値の定理、閉区間での最大値・最小値 |
+| [5巻4章 関数の極限と連続性](../原稿/5巻/04_関数の極限と連続性.md) | [FunctionLimits.lean](FunctionLimits.lean) · [TaylorSeries.lean](TaylorSeries.lean) | ε-δ による定義と数列による特徴づけ、連続関数が収束を保つこと、二分した区間の縮小による中間値の定理、閉区間での最大値・最小値。§4.6 の具体的なワイエルシュトラス関数の連続性と各点での微分不能性は mathlib の定理を適用 |
 | [5巻5章 弧長とπ](../原稿/5巻/05_弧長とπ.md) | [ArcLength.lean](ArcLength.lean) · [GeometricSine.lean](GeometricSine.lean) · [SineLimit.lean](SineLimit.lean) · [ArcComparison.lean](ArcComparison.lean) | 内接折れ線による弧長の加法性と拡大縮小、半円弧の長さの存在、円周 `2πr`、四分円以下の弧長と接線・弦の比較。`sin x ≤ x ≤ tan x` と弧長で定義した正弦の比の両側極限。円周率と、全実数に周期拡張した単位円上の点の両座標が mathlib の値と一致すること |
 | [5巻6章 級数](../原稿/5巻/06_級数.md) | [Series.lean](Series.lean) · [SeriesRearrangement.lean](SeriesRearrangement.lean) · [Basel.lean](Basel.lean) | 部分和による収束の定義、定理6.1〜6.6、交代調和級数の条件収束、定理6.7 の絶対収束と条件収束の並べ替え。補題6.9 の余接の有限和と、定理6.8 のバーゼル問題 |
 | [5巻7章 微分](../原稿/5巻/07_微分.md) | [Derivatives.lean](Derivatives.lean) | 差商の極限と微分の同値、定理7.1 の連続性、自然数乗の微分、定理7.3〜7.5 の極値・ロル・平均値。導関数がゼロのときの定数性、導関数の符号による増加と大きさによるリプシッツ評価 |
@@ -71,13 +71,13 @@
 | [5巻16章 多変数](../原稿/5巻/16_多変数.md) | [MultivariableCalculus.lean](MultivariableCalculus.lean) | 偏微分できても連続でない例、二階全微分の対称性、長方形でのフビニ、ガウス積分、平面の変数変換と極座標のヤコビアン |
 | [6巻1章 場合の数](../原稿/6巻/01_場合の数.md) | [Counting.lean](Counting.lean) | 和と積の法則、順列と定理1.1 の組合せの公式、重複順列と重複組合せ。鳩の巣原理、二つと三つの有限集合の包除原理 |
 | [6巻2章 そもそも確率とは](../原稿/6巻/02_そもそも確率とは.md) | [FiniteProbability.lean](FiniteProbability.lean) · [Counting.lean](Counting.lean) | 有限一様分布での事象の確率、有限分布の確率の範囲・余事象・加法定理。365日一様のモデルで22人と23人の誕生日の一致確率を計算 |
-| [6巻3章 条件付き確率とベイズ](../原稿/6巻/03_条件付き確率とベイズ.md) | [FiniteProbability.lean](FiniteProbability.lean) | 有限分布での条件付けと乗法定理、独立性と条件付き確率の関係。定理3.1・3.2 の全確率とベイズ、サイコロの例 |
+| [6巻3章 条件付き確率とベイズ](../原稿/6巻/03_条件付き確率とベイズ.md) | [FiniteProbability.lean](FiniteProbability.lean) | 有限分布での条件付けと乗法定理、独立性と条件付き確率の関係。定理3.1・3.2 の全確率とベイズ、サイコロの例。モンティ・ホール問題で常に選び直す戦略の当選確率と、司会者が公平に選ぶ場合の扉3を開けた後の条件付き当選確率 |
 | [6巻4章 確率漸化式](../原稿/6巻/04_確率漸化式.md) | [ProbabilityRecurrences.lean](ProbabilityRecurrences.lean) | §4.3 の破産問題。有限回以内の確率を再帰で定義し、その極限が境界付き漸化式を満たすことを示して、公平な場合と勝率が正で公平でない場合の式を導く |
 | [6巻5章 確率変数と分布](../原稿/6巻/05_確率変数と分布.md) | [ProbabilityDistributions.lean](ProbabilityDistributions.lean) | 分布関数の単調性・両端での極限・分布の一意性。二項・幾何・ポアソン分布の確率質量、二項分布のポアソン極限。指数分布の無記憶性、正規密度の正規化と正規分布の標準化 |
 | [6巻6章 期待値と分散](../原稿/6巻/06_期待値と分散.md) | [FiniteExpectation.lean](FiniteExpectation.lean) | 有限分布で定理6.1 の期待値の線形性、定理6.2 の直積分布での積の期待値。定理6.3〜6.6 の分散、チェビシェフの不等式、共分散、相関係数と等号条件 |
 | [6巻7章 大数の法則と中心極限定理](../原稿/6巻/07_大数の法則と中心極限定理.md) | [ProbabilityLimitLaws.lean](ProbabilityLimitLaws.lean) | 標本平均の期待値と分散、チェビシェフの不等式による定理7.1 の弱法則、概収束による強法則。定理7.2 の標準化した和の分布収束と、原稿どおり標本平均の区間確率で書いた正規積分への収束 |
 | [6巻8章 統計](../原稿/6巻/08_統計.md) | [DescriptiveStatistics.lean](DescriptiveStatistics.lean) | 有限データで平均が二乗誤差を一意に最小化すること。説明変数にばらつきがあるときの最小二乗直線と解の一意性、両変数の標準偏差が正のときの相関係数による傾きの表示 |
-| [6巻9章 推定と検定](../原稿/6巻/09_推定と検定.md) | [StatisticalInference.lean](StatisticalInference.lean) · [ProbabilityLimitLaws.lean](ProbabilityLimitLaws.lean) | 標本平均と標本分散の不偏性、標本平均の分散。100回のうち60回表が出た例の正確な両側 p 値が0.056と0.057の間にあること |
+| [6巻9章 推定と検定](../原稿/6巻/09_推定と検定.md) | [StatisticalInference.lean](StatisticalInference.lean) · [ProbabilityLimitLaws.lean](ProbabilityLimitLaws.lean) | 標本平均と不偏分散（分母 $n-1$）の不偏性、標本平均の分散。100回のうち60回表が出た例の正確な両側 p 値が0.056と0.057の間にあること |
 | [6巻10章 場合の数と確率の武器庫](../原稿/6巻/10_場合の数と確率の武器庫.md) | [CountingTechniques.lean](CountingTechniques.lean) | 重複組合せ、カタラン数による道の数、定理10.1 のバーンサイドの補題、指示変数の和の期待値 |
 | [7巻1章 ベクトル空間](../原稿/7巻/01_ベクトル空間.md) | [LinearAlgebraCore.lean](LinearAlgebraCore.lean) | 部分空間の和と共通部分、有限個のベクトルが生成する部分空間と線形結合の同値 |
 | [7巻2章 一次独立と基底と次元](../原稿/7巻/02_一次独立と基底と次元.md) | [LinearAlgebraCore.lean](LinearAlgebraCore.lean) | 定理2.1〜2.3 の有限次元での基底の存在、次元による基底の判定、部分空間の次元と座標表示の一意性 |
@@ -93,7 +93,7 @@
 | [8巻1章 群](../原稿/8巻/01_群.md) | [GroupTheoryCore.lean](GroupTheoryCore.lean) | 単位元・逆元の一意性と消去法則、三点の置換で積が可換でない例 |
 | [8巻2章 部分群と準同型](../原稿/8巻/02_部分群と準同型.md) | [GroupTheoryCore.lean](GroupTheoryCore.lean) | 補題2.1 と定理2.2 の剰余類とラグランジュ、系2.3・2.4 の元の位数・素数位数の群、定理2.5・2.6 の剰余群と第一同型定理 |
 | [8巻3章 いろいろな群](../原稿/8巻/03_いろいろな群.md) | [GroupTheoryCore.lean](GroupTheoryCore.lean) · [SlidingParity.lean](SlidingParity.lean) | 定理3.1〜3.4 の巡回群の分類、置換の巡回分解と一意性、互換の個数からの符号、交代群の単純性。ケイリーの定理、二面体群の位数・生成元の関係式・非可換性。15パズルで空欄を固定した二枚の交換が不可能なこと |
-| [8巻4章 環](../原稿/8巻/04_環.md) | [FieldExtensions.lean](FieldExtensions.lean) | 剰余環の積、環の第一同型定理、素イデアルによる剰余が整域になること |
+| [8巻4章 環](../原稿/8巻/04_環.md) | [FieldExtensions.lean](FieldExtensions.lean) · [JacobianCounterexample.lean](JacobianCounterexample.lean) | 剰余環の積、環の第一同型定理、素イデアルによる剰余が整域になること。§4.5 の複素三変数多項式写像の形式偏微分から行列式 $-2$ を導き、異なる三点の像が一致することを確認 |
 | [8巻5章 体](../原稿/8巻/05_体.md) | [FieldExtensions.lean](FieldExtensions.lean) | 極大イデアルで割った剰余環の体構造、有限体の位数、素数べきごとの存在と同型を除く一意性、有限体の乗法群の巡回性 |
 | [8巻6章 体の拡大](../原稿/8巻/06_体の拡大.md) | [FieldExtensions.lean](FieldExtensions.lean) · [GeometricConstructions.lean](GeometricConstructions.lean) | 最小多項式と既約性、単拡大のべき基底と多項式の剰余体による表示、拡大次数の乗法性、平方根の添加と作図の次数条件 |
 | [8巻7章 ガロア理論](../原稿/8巻/07_ガロア理論.md) | [FieldExtensions.lean](FieldExtensions.lean) · [RadicalObstructions.lean](RadicalObstructions.lean) | 有限ガロア拡大の次数と群の位数、中間体と部分群の反順序同型、既約多項式のガロア群が非可解なら根をべき根で表せないこと。`X ^ 5 - 4 * X + 2` の根をべき根で表せないことと、5以上の各次数での反例の存在 |
