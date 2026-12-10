@@ -1,4 +1,70 @@
 {
+  "foundation_audit": {
+    "verdict": "PASS",
+    "targets": [
+      "1巻 定理9.5",
+      "2巻 定理3.11",
+      "5巻 補題8.4・定理8.5、e の一意性、対数の微分"
+    ],
+    "rounds": 3,
+    "reviewer": {
+      "mode": "independent-agent",
+      "model": "gpt-6.1-sol",
+      "fresh_context": true
+    },
+    "generated_at": "2026-12-10T10:46:46Z",
+    "hash_encoding": "UTF-8, LF",
+    "audited_input_hashes": {
+      "0巻/04_自然数.md": "sha256:cf321b7b2e2c6674f7b2bdae1a8fccae703cc076af9b2bc3715b877b59889114",
+      "1巻/04_掛け算.md": "sha256:bf42cf36891c1fc00c0453f88ed802b2c6203d4dd060b24f577b64d48bcb7657",
+      "1巻/05_割り算.md": "sha256:1dd53c9498bbd48ec6f8fe0e68a21791565fcbe53ed1263b5498511c553571ee",
+      "1巻/07_分数と小数.md": "sha256:2bf9e495225c932fd3ba0ed71278ec41674600e3d78ef95241558f7cb8efa9dc",
+      "1巻/08_負の数.md": "sha256:34c8d86ebad1c2f80293489cd8530739642c19b8b682a6ffc8020c89107926d9",
+      "1巻/09_無理数と実数.md": "sha256:6ea66ec365ff552c2d8b9081324c6445a16471943d827ca1c1c76f2de7811365",
+      "2巻/01_図形のはじまり.md": "sha256:2335e0a74d903fa006f5eae719efeaebbbf3386af27938b2a2a6f6eb55a32757",
+      "2巻/02_角と平行線.md": "sha256:87a94f1bad8a1e62a2654ad1da1bb1950526cda59471a8f1aabb8adf414c8610",
+      "2巻/03_三角形.md": "sha256:806c7b2532f248135d77f82e3f6cfe8e3748b15e71b78fbe48c7213850959cae",
+      "4巻/05_指数関数.md": "sha256:a6c15faa07c9d1a52983aaa763510d0a07d16962f29e0e4d90802653dec99f66",
+      "4巻/06_対数関数.md": "sha256:3d2ff482d55403cfbb25c7ea5d49368b79002008bb04143dc81a0ac22ebe948e",
+      "5巻/03_極限.md": "sha256:9430d303823b31453a8617add7166c5e5177388c562e2aa834f3d2416d8d53cf",
+      "5巻/04_関数の極限と連続性.md": "sha256:8ddbc946f230642e78581e00edbc36923e86b83b111bdfc54a638f735740a8a9",
+      "5巻/07_微分.md": "sha256:d7fe8d6e4fc8302fb87d227dcbdd5bd3d7c9bbd785d3818487f8833c1867d34e",
+      "5巻/08_いろいろな関数の微分.md": "sha256:36d7f236da031786bcc3053c477f126ec22841a5ba16d35ad561c5ced57a6e36",
+      "5巻/09_eの正体.md": "sha256:d43f2ba3e89f16e16efb440bd8020f94ea8371f11ae2b1cd03fa073d599c92d9"
+    },
+    "issues": [
+      {
+        "id": "D1",
+        "description": "非負の元・整数部分・末尾9の桁比較",
+        "status": "closed"
+      },
+      {
+        "id": "D2",
+        "description": "負の集合の上限への帰着",
+        "status": "closed"
+      },
+      {
+        "id": "P1",
+        "description": "平行線の内部交点と順序",
+        "status": "closed"
+      },
+      {
+        "id": "X1",
+        "description": "有理数比から一般の刻み幅への極限と下限",
+        "status": "closed"
+      },
+      {
+        "id": "X2",
+        "description": "正の指数による底の変換と逆数による拡張",
+        "status": "closed"
+      },
+      {
+        "id": "X3",
+        "description": "対数の微分が引用する逆関数の連続性",
+        "status": "closed"
+      }
+    ]
+  },
   "audit_skill": "proof-checker",
   "verdict": "PASS",
   "reason_code": "all_obligations_discharged",
@@ -14,14 +80,14 @@
   "audited_input_hashes": {
     "5巻/05_弧長とπ.md": "sha256:96b1cff77f599dd2d3937d7d16c2439a0e1f22d2a1fece2e21c12e3b618febda",
     "4巻/11_オイラーの公式と等式.md": "sha256:f371fcb4dc174f9b040baa19b245448ece1f98cde983e5887e887f04fabfe6eb",
-    "5巻/04_関数の極限と連続性.md": "sha256:122ceac2d3a237a936f6aa67aaff7d5ed6446ad57e26b3e085d80375cd1248bf",
+    "5巻/04_関数の極限と連続性.md": "sha256:8ddbc946f230642e78581e00edbc36923e86b83b111bdfc54a638f735740a8a9",
     "5巻/14_関数列の収束とテイラー展開.md": "sha256:fd0c184a98077f601fc429258d55f5ae35eec22eabc3ea123e15ce432cf92111",
     "4巻/10_複素関数への入口.md": "sha256:c988c498db7c587876a2552c68d8596c704cfd1a4bd16e0c8fd1da262d73c020",
     "2巻/07_三角比.md": "sha256:a2c05ff51087a7839a1f949bb8ecd5f663a23f628a01959c7fa441e67abaca6a",
     "4巻/07_三角関数.md": "sha256:36559fda0cbd747d03310daf004dc9e1dbd69a31c97d710ac46aae2cefc3687d",
     "4巻/09_関数を多項式で近似する.md": "sha256:be933d44539f90c21ecbb6d440a45b53d69948dfe1042a6ef15dd14a0074b511",
-    "2巻/03_三角形.md": "sha256:4bd120256dcedc8d4ac0df0a08108fb61767d4d3b1a5dfaffdda97dbecdfc286",
-    "5巻/08_いろいろな関数の微分.md": "sha256:b51e14eda594438461a6453d21a92f6701e7af701c6abb0aebd852d6ef2208ba"
+    "2巻/03_三角形.md": "sha256:806c7b2532f248135d77f82e3f6cfe8e3748b15e71b78fbe48c7213850959cae",
+    "5巻/08_いろいろな関数の微分.md": "sha256:36d7f236da031786bcc3053c477f126ec22841a5ba16d35ad561c5ced57a6e36"
   },
   "august_input_hashes": {
     "5巻/05_弧長とπ.md": "sha256:54f72f893230fb37764640d3033205d1c8df6f42286b7d028cf217f1d8993c0e",

@@ -1,4 +1,18 @@
 {
+  "foundation_audit": {
+    "status": "PASS",
+    "rounds": 3,
+    "fixed_issue_ids": [
+      "D1",
+      "D2",
+      "P1",
+      "X1",
+      "X2",
+      "X3"
+    ],
+    "open_issue_ids": [],
+    "closure": "第3回に独立レビュアが5巻4章の補題と5巻8章での適用を再確認"
+  },
   "status": "PASS",
   "rounds": 3,
   "fixed_issue_ids": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "E1", "E2", "E3", "E4", "F1", "F2", "F3", "F4", "F5"],
