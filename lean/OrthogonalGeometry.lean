@@ -68,4 +68,9 @@ theorem real_symmetric_matrix_orthogonal_diagonalization {n : Type*} [Fintype n]
     simpa only [Matrix.star_eq_conjTranspose, conjTranspose_eq_transpose_of_trivial, RCLike.ofReal_real_eq_id,
       Function.id_comp] using h
 
+theorem conic_discriminant_eq_neg_four_det (a b c : ℝ) :
+    b ^ 2 - 4 * a * c = -4 * (!![a, b / 2; b / 2, c]).det := by
+  rw [Matrix.det_fin_two_of]
+  ring
+
 end MathTraverse.OrthogonalGeometry

@@ -10,6 +10,15 @@ namespace MathTraverse.MatrixEquations
 
 open Matrix
 
+theorem elimination_example (x y z : ℚ) :
+    (x + 2 * y + z = 4 ∧ 2 * x + 5 * y + 3 * z = 10 ∧ x + 3 * y + 3 * z = 8) ↔
+      (x = 2 ∧ y = 0 ∧ z = 2) := by
+  constructor
+  · rintro ⟨h₁, h₂, h₃⟩
+    exact ⟨by linarith, by linarith, by linarith⟩
+  · rintro ⟨rfl, rfl, rfl⟩
+    norm_num
+
 variable {K n m : Type*} [Field K] [Fintype n] [DecidableEq n]
 
 theorem invertible_row_transform_preserves_solutions [Fintype m]

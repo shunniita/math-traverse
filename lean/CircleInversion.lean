@@ -12,6 +12,11 @@ open scoped RealInnerProductSpace
 
 variable {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V]
 
+theorem coordinate_bisector_equation (a c x y : ℝ) :
+    (x - a) ^ 2 + y ^ 2 = x ^ 2 + (y - c) ^ 2 ↔
+      a * (x - a / 2) - c * (y - c / 2) = 0 := by
+  constructor <;> intro h <;> linarith
+
 theorem inversion_distance_product {c x : V} (notCenter : x ≠ c) (R : ℝ) :
     dist c x * dist c (inversion c R x) = R ^ 2 := by
   rw [dist_center_inversion, mul_comm, div_mul_cancel₀ _ (dist_ne_zero.mpr notCenter.symm)]

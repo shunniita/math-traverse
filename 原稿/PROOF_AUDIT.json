@@ -13,14 +13,14 @@
   "hash_encoding": "UTF-8, LF",
   "audited_input_hashes": {
     "5巻/05_弧長とπ.md": "sha256:96b1cff77f599dd2d3937d7d16c2439a0e1f22d2a1fece2e21c12e3b618febda",
-    "4巻/11_オイラーの公式と等式.md": "sha256:f5b07fc44d1297c7237d9ee1bff34df04f7774940e885b29bfe370ef9b62d313",
+    "4巻/11_オイラーの公式と等式.md": "sha256:f371fcb4dc174f9b040baa19b245448ece1f98cde983e5887e887f04fabfe6eb",
     "5巻/04_関数の極限と連続性.md": "sha256:122ceac2d3a237a936f6aa67aaff7d5ed6446ad57e26b3e085d80375cd1248bf",
-    "5巻/14_関数列の収束とテイラー展開.md": "sha256:878fcd82924f63b33ce1200fae1ab90116e53cc7bc849ee9c3860d9af59a8d34",
+    "5巻/14_関数列の収束とテイラー展開.md": "sha256:fd0c184a98077f601fc429258d55f5ae35eec22eabc3ea123e15ce432cf92111",
     "4巻/10_複素関数への入口.md": "sha256:c988c498db7c587876a2552c68d8596c704cfd1a4bd16e0c8fd1da262d73c020",
     "2巻/07_三角比.md": "sha256:a2c05ff51087a7839a1f949bb8ecd5f663a23f628a01959c7fa441e67abaca6a",
     "4巻/07_三角関数.md": "sha256:36559fda0cbd747d03310daf004dc9e1dbd69a31c97d710ac46aae2cefc3687d",
     "4巻/09_関数を多項式で近似する.md": "sha256:be933d44539f90c21ecbb6d440a45b53d69948dfe1042a6ef15dd14a0074b511",
-    "2巻/03_三角形.md": "sha256:d7c142e167d3a2cb3cdb7a2acff6ad292754d7c96cd967dc324c23362a4612b9",
+    "2巻/03_三角形.md": "sha256:4bd120256dcedc8d4ac0df0a08108fb61767d4d3b1a5dfaffdda97dbecdfc286",
     "5巻/08_いろいろな関数の微分.md": "sha256:b51e14eda594438461a6453d21a92f6701e7af701c6abb0aebd852d6ef2208ba"
   },
   "august_input_hashes": {
