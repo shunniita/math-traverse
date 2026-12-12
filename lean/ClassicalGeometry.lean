@@ -49,6 +49,15 @@ theorem nine_point_circle_center_and_radius (t : Affine.Triangle ℝ P) :
     vadd_vsub, smul_smul]
   norm_num [Affine.Simplex.centroid]
 
+theorem euler_line_positions (t : Affine.Triangle ℝ P) :
+    t.centroid -ᵥ t.circumcenter = (1 / 3 : ℝ) • (t.orthocenter -ᵥ t.circumcenter) ∧
+    t.ninePointCircle.center -ᵥ t.circumcenter = (1 / 2 : ℝ) • (t.orthocenter -ᵥ t.circumcenter) := by
+  constructor
+  · rw [t.orthocenter_eq_smul_vsub_vadd_circumcenter, vadd_vsub, smul_smul]
+    norm_num [Affine.Simplex.centroid]
+  · rw [(nine_point_circle_center_and_radius t).1, midpoint_vsub_left]
+    norm_num
+
 theorem stewart (a b c p : P) (between : ∠ b p c = Real.pi) :
     dist a c ^ 2 * dist b p + dist a b ^ 2 * dist p c =
       dist b c * (dist a p ^ 2 + dist b p * dist p c) := by

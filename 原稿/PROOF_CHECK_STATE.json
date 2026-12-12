@@ -1,4 +1,21 @@
 {
+  "reader_edition": {
+    "last_reviewed": "2026-12-13",
+    "scope": "Focused checks listed in PROOF_AUDIT.md, 2026-12-13",
+    "rounds": 3,
+    "fixed_issue_ids": [
+      "EULER_POSITIONS",
+      "SLICE_ORDER",
+      "FINITE_WALK",
+      "EX_PRECONDITIONS",
+      "VOLUME_SCOPE"
+    ],
+    "open_issue_ids": [],
+    "status": "PASS",
+    "counterexamples": [
+      "Reversed slice bounds for the constant function 1 give a signed integral of -1 on an empty slice. The corrected hypothesis excludes reversed bounds."
+    ]
+  },
   "foundation_audit": {
     "status": "PASS",
     "rounds": 3,

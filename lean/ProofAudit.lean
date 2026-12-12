@@ -26,14 +26,17 @@ def check : CommandElabM Unit := do
   let env ← getEnv
   let allowed := [`propext, `Classical.choice, `Quot.sound]
   let checked := env.constants.toList.filter fun (name, info) =>
-    name.toString.startsWith "MathTraverse." && info.isTheorem
+    info.isTheorem && (`MathTraverse).isPrefixOf (privateToUserName name)
   if checked.isEmpty then
     throwError "No MathTraverse theorem declarations found"
+  let privateCount := checked.countP fun (name, _) => isPrivateName name
+  if privateCount == 0 then
+    throwError "The axiom audit did not include any private MathTraverse theorems"
   for (name, _) in checked do
     for axiomName in ← Lean.collectAxioms name do
       unless allowed.contains axiomName do
         throwError "{name} depends on {axiomName}"
-  logInfo m!"Checked axioms of {checked.length} theorem declarations"
+  logInfo m!"Checked axioms of {checked.length} theorem declarations ({privateCount} private)"
 
   let trigDerivatives := [`Real.hasDerivAt_sin, `Real.hasDerivAt_cos, `Complex.hasDerivAt_sin,
     `Complex.hasDerivAt_cos, `Real.deriv_sin, `Real.deriv_cos]

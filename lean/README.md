@@ -2,6 +2,10 @@
 
 ルートの [README](../README.md#lean-4-で証明を検証する) に検証コマンドがあります。Lean は v4.37.0-rc2 を使います。mathlib は [リンデマン・ワイエルシュトラスの定理を収録したコミット](https://github.com/leanprover-community/mathlib4/tree/89cf8dfb1c1dc901be710dc9a08a3494086b83f1) に固定しています。
 
+各行はその章のどこまでを検証したかを示します。「仮定」と記した段階は Lean の定理に前提として渡しています。公理の検査には `MathTraverse` 名前空間の非公開の補題や Lean が自動生成した定理宣言も含みます。検査件数と本文の定理数は異なります。
+
+2026年12月13日の読書版では、全112章に対応する証明をビルドしました。公理を調べた定理宣言は2,239件で、このうち838件は非公開です。さらに、弧長から定めた円周率と既存の円周率の一致、正弦の微分、余弦の微分、縦の切り口から求める円の面積、符号付き無限小数の上限の存在について、計5件の証明の依存関係を調べました。
+
 | 原稿 | Lean ファイル | 検証した範囲 |
 | --- | --- | --- |
 | [0巻1章 集合](../原稿/0巻/01_集合.md) | [SetsAndMaps.lean](SetsAndMaps.lean) | §1.5 のド・モルガンの法則。集合を元ごとの所属条件で表す |
@@ -24,16 +28,16 @@
 | [1巻13章 フェルマーの最終定理](../原稿/1巻/13_フェルマーの最終定理.md) | [FermatExponents.lean](FermatExponents.lean) | 定理13.2 の無限降下法による四乗の和の非存在、指数3・4の場合、一般の場合を奇素数の指数に還元すること |
 | [2巻1章 図形のはじまり](../原稿/2巻/01_図形のはじまり.md) | [Geometry.lean](Geometry.lean) · [ModelAngles.lean](ModelAngles.lean) · [ParallelAngles.lean](ParallelAngles.lean) | 定理1.1 の角度計算。座標模型で、指定した半平面と角度での半直線上の同距離の点の存在と一意性、角の加法と補角、SAS の合同条件、平行線の存在と一意性 |
 | [2巻2章 角と平行線](../原稿/2巻/02_角と平行線.md) | [ParallelAngles.lean](ParallelAngles.lean) | 座標模型で定理2.1〜2.4、系2.5、定理2.6、系2.7 の対頂角、外角、錯角と平行の同値、平行線の推移性、三角形の内角和 |
-| [2巻3章 三角形](../原稿/2巻/03_三角形.md) | [Geometry.lean](Geometry.lean) · [CoordinateGeometry.lean](CoordinateGeometry.lean) · [ModelAngles.lean](ModelAngles.lean) · [TriangleGeometry.lean](TriangleGeometry.lean) | 座標模型で定理3.1〜3.3 と3.5 の合同と二等辺三角形、定理3.10 の垂線の足と距離の平方での最短性、定理3.11〜3.14 の比例・相似・中点連結、定理3.15 の角の二等分線、定理3.16・3.17 のメネラウスとチェバ。定理3.11 の第二段に当たる稠密性の議論 |
+| [2巻3章 三角形](../原稿/2巻/03_三角形.md) | [Geometry.lean](Geometry.lean) · [CoordinateGeometry.lean](CoordinateGeometry.lean) · [ModelAngles.lean](ModelAngles.lean) · [TriangleGeometry.lean](TriangleGeometry.lean) | 座標模型で定理3.1〜3.3 と3.5 の合同と二等辺三角形、定理3.10 の垂線の足と距離の平方での最短性、定理3.11〜3.14 の比例・相似・中点連結、定理3.15 の角の二等分線、定理3.16・3.17 のメネラウスとチェバ。定理3.11 の第二段に当たる稠密性の議論（有理数比での比例、射影が順序を保つこと、比を挟む点の稠密性を仮定） |
 | [2巻4章 円と角](../原稿/2巻/04_円と角.md) | [CircleGeometry.lean](CircleGeometry.lean) | 座標模型で定理4.1〜4.5 の直線と円の共有点、弦の垂直二等分線、外接円の存在と一意性、接線と二等分線。定理4.6〜4.10 の円周角とその逆、接弦定理、内接四角形の対角の和とその逆 |
-| [2巻5章 面積と体積](../原稿/2巻/05_面積と体積.md) | [PlaneArea.lean](PlaneArea.lean) · [IntegralCalculus.lean](IntegralCalculus.lean) | 定理5.2 の長方形の面積、系5.3〜5.5 の三角形・平行四辺形・台形の面積。拡大に伴う三角形の面積の変化と、底辺上の点で分割したときの加法性。定理5.8・5.9 の角柱・角錐、および円・球の断面からの計算 |
-| [2巻6章 ピタゴラスの定理ふたたび](../原稿/2巻/06_ピタゴラスの定理ふたたび.md) | [Geometry.lean](Geometry.lean) · [CoordinateGeometry.lean](CoordinateGeometry.lean) | 定理6.1 の相似による証明で二つの補助三角形に AA を適用する部分と、面積による証明の代数計算。座標模型での三平方と直交の同値 |
+| [2巻5章 面積と体積](../原稿/2巻/05_面積と体積.md) | [PlaneArea.lean](PlaneArea.lean) · [IntegralCalculus.lean](IntegralCalculus.lean) | 定理5.2 の長方形の面積、系5.3〜5.5 の三角形・平行四辺形・台形の面積。拡大に伴う三角形の面積の変化と、底辺上の点で分割したときの加法性。定理5.8・5.9 の角柱・角錐、円・球については、切り口の長さや面積を表す関数の積分計算 |
+| [2巻6章 ピタゴラスの定理ふたたび](../原稿/2巻/06_ピタゴラスの定理ふたたび.md) | [Geometry.lean](Geometry.lean) · [CoordinateGeometry.lean](CoordinateGeometry.lean) | 定理6.1 の相似による証明で二つの補助三角形に AA を適用する部分（二角相等から辺の比が出ることと、垂線の足が斜辺の内部にあることを仮定）と、面積による証明の代数計算（分割した領域の面積の等式を仮定）。座標模型での三平方と直交の同値 |
 | [2巻7章 三角比](../原稿/2巻/07_三角比.md) | [ModelAngles.lean](ModelAngles.lean) · [CircleGeometry.lean](CircleGeometry.lean) | 座標模型で §7.3 の対辺と正弦の比が外接円の直径に等しいこと、§7.4 の余弦定理、§7.5 の行列式で表した面積の公式 |
 | [2巻8章 作図](../原稿/2巻/08_作図.md) | [CircleGeometry.lean](CircleGeometry.lean) · [GeometricConstructions.lean](GeometricConstructions.lean) · [ConstructiblePoints.lean](ConstructiblePoints.lean) · [ConstructibleArithmetic.lean](ConstructibleArithmetic.lean) · [RegularPolygons.lean](RegularPolygons.lean) · [Transcendence.lean](Transcendence.lean) | 定理8.1 の二円の交点とその対称性。三種類の交点操作と、座標が次数 `2 ^ k` の体に入ること。四則と平方根で与えた点の作図。ガウス・ワンツェルの定理と正十七角形の全頂点を作図できること。立方体倍積、60度の三等分、円の正方化の作図不能性 |
 | [2巻9章 立体幾何](../原稿/2巻/09_立体幾何.md) | [SpatialGeometry.lean](SpatialGeometry.lean) | 内積空間で定理9.1 の二方向との直交から平面全体との直交を導き、定理9.2 の三垂線を計算。定理9.4 では角欠損とオイラー標数の式から五つの候補と頂点・辺・面の数を決定 |
-| [2巻10章 幾何の武器庫 初等編](../原稿/2巻/10_幾何の武器庫_初等編.md) | [ClassicalGeometry.lean](ClassicalGeometry.lean) | 定理10.1 の方べきと接線・割線、中心が非共線な三円の根心。定理10.2 のトレミー、§10.3 の二等分線の長さの式と等号条件、底辺を単位線分に置いた定理10.4 のシムソン線とその逆、定理10.5 の九点円、定理10.6 のスチュワートと中線 |
+| [2巻10章 幾何の武器庫 初等編](../原稿/2巻/10_幾何の武器庫_初等編.md) | [ClassicalGeometry.lean](ClassicalGeometry.lean) | 定理10.1 の方べきと接線・割線、中心が非共線な三円の根心。定理10.2 のトレミー、§10.3 の二等分線の長さの式と等号条件、底辺を単位線分に置いた定理10.4 のシムソン線とその逆、定理10.5 の九点円、オイラー線上で外心から垂心へ向かうベクトルの 1/3 が重心、1/2 が九点円の中心までの変位になること、定理10.6 のスチュワートと中線 |
 | [2巻11章 幾何学の地平](../原稿/2巻/11_幾何学の地平.md) | [NonEuclideanGeometry.lean](NonEuclideanGeometry.lean) | 球面の八分の一を占める三角形の三つの直角と、外角が離れた内角に等しいこと。境界に直交する円の中心の条件と、円板内の二点を通る場合の存在・一意性の条件。ポアンカレ円板の半径方向の長さ、境界での発散、メビウス変換による線素の保存 |
-| [3巻1章 座標の発明](../原稿/3巻/01_座標の発明.md) | [CoordinateGeometry.lean](CoordinateGeometry.lean) · [RealGeometry.lean](RealGeometry.lean) · [ModelAngles.lean](ModelAngles.lean) | §1.2 の中点座標・距離の性質、定理1.2 の直線の存在・一意性、§1.5 の平面分離の計算、§1.6 の行列式が非零の場合の交点、§1.7 の三角不等式と座標模型での SAS |
+| [3巻1章 座標の発明](../原稿/3巻/01_座標の発明.md) | [CoordinateGeometry.lean](CoordinateGeometry.lean) · [RealGeometry.lean](RealGeometry.lean) · [ModelAngles.lean](ModelAngles.lean) | §1.2 の中点座標・距離の性質、定理1.2 の直線の存在・一意性、§1.5 の平面分離の計算、§1.6 の行列式が非零の場合の交点、§1.7 の三角不等式と座標模型での SAS。角の定義には内積と逆余弦を使い、本文の半円の目盛りからの導出は対象外 |
 | [3巻2章 二次曲線](../原稿/3巻/02_二次曲線.md) | [ConicGeometry.lean](ConicGeometry.lean) | §2.1〜2.3 の放物線・楕円・双曲線の焦点条件と標準形の同値。§2.4 の離心率による表示、回転による交差項の消去と判別式の不変性 |
 | [3巻3章 媒介変数表示と極座標](../原稿/3巻/03_媒介変数表示と極座標.md) | [ParametricCurves.lean](ParametricCurves.lean) · [MultivariableCalculus.lean](MultivariableCalculus.lean) | 極座標での点の表示、原点を通る円と二次曲線の極方程式。サイクロイドの座標の微分、一弧の速さと高さを用いた弧長・面積の積分の計算 |
 | [3巻4章 幾何ベクトル](../原稿/3巻/04_幾何ベクトル.md) | [GeometricVectors.lean](GeometricVectors.lean) · [SpatialGeometry.lean](SpatialGeometry.lean) | 矢印を平行移動で同一視した商と変位の対応、変位の加法、内積の余弦による表示、内分点と重心、平行の行列式による判定、外積の直交性とノルムの平方の恒等式 |
@@ -62,13 +66,13 @@
 | [5巻7章 微分](../原稿/5巻/07_微分.md) | [Derivatives.lean](Derivatives.lean) | 差商の極限と微分の同値、定理7.1 の連続性、自然数乗の微分、定理7.3〜7.5 の極値・ロル・平均値。導関数がゼロのときの定数性、導関数の符号による増加と大きさによるリプシッツ評価 |
 | [5巻8章 いろいろな関数の微分](../原稿/5巻/08_いろいろな関数の微分.md) | [TrigDerivatives.lean](TrigDerivatives.lean) · [DifferentiationRules.lean](DifferentiationRules.lean) | 積・商・合成と局所逆関数の微分。弧長で得た極限から正弦と余弦を微分し、正接、逆三角関数、指数・対数・べきの公式も検証。指数の差商の単調性と極限、底の一意性、べき・指数・正弦の高次導関数 |
 | [5巻9章 eの正体](../原稿/5巻/09_eの正体.md) | [Exponential.lean](Exponential.lean) · [Transcendence.lean](Transcendence.lean) | 定理9.1〜9.3 の複利の単調性と上界、複利極限と階乗級数の一致。定理9.4 の微分方程式の解、階乗級数の余りの評価と定理9.5 の無理数性。§9.5 の `e` と `π` の超越性 |
-| [5巻10章 積分](../原稿/5巻/10_積分.md) | [IntegralCalculus.lean](IntegralCalculus.lean) | 定理10.2 の判定。定理10.3 の連続関数では、標本点付きリーマン和が区間積分に近づき、下和の上限と上和の下限も区間積分に一致する。定理10.5 の積分の平均値 |
-| [5巻11章 微分積分学の基本定理](../原稿/5巻/11_微分積分学の基本定理.md) | [IntegralCalculus.lean](IntegralCalculus.lean) | 定理11.1 と定理11.3 の基本定理、定理11.2 の原始関数の定数差。断面で表した円の面積 `πr²`、球の体積 `4πr³/3`、角柱と角錐の体積 |
+| [5巻10章 積分](../原稿/5巻/10_積分.md) | [IntegralCalculus.lean](IntegralCalculus.lean) | 定理10.2 の判定（下和が上和以下であることと、共通の細分の存在を仮定）。定理10.3 の連続関数では、標本点付きリーマン和が区間積分に近づき、下和の上限と上和の下限も区間積分に一致する。定理10.5 の積分の平均値 |
+| [5巻11章 微分積分学の基本定理](../原稿/5巻/11_微分積分学の基本定理.md) | [IntegralCalculus.lean](IntegralCalculus.lean) | 定理11.1 と定理11.3 の基本定理、定理11.2 の原始関数の定数差。円・球・角柱・角錐の切り口を表す関数を積分し、それぞれ `πr²`、`4πr³/3`、`Bh`、`Bh/3` を得る計算（底面積 B、高さ h） |
 | [5巻12章 極限の武器庫](../原稿/5巻/12_極限の武器庫.md) | [LimitTechniques.lean](LimitTechniques.lean) | 定理12.1 の差分の比から比への収束とチェザロ平均、0/0 型の右極限でのロピタルの定理。定理12.2 の閉区間上の縮小写像と誤差評価、定理12.3 の等分割で右端を取る区分求積 |
 | [5巻13章 積分の武器庫](../原稿/5巻/13_積分の武器庫.md) | [IntegrationTechniques.lean](IntegrationTechniques.lean) | 定理13.1 の反転と偶奇による対称積分、定理13.2 とウォリスの積。半角の正接による正弦・余弦の表示、無限区間での逆べきの可積分性の判定と値 |
 | [5巻14章 関数列の収束とテイラー展開](../原稿/5巻/14_関数列の収束とテイラー展開.md) | [TaylorSeries.lean](TaylorSeries.lean) | 一様極限の連続性と項別積分、導関数の一様収束と一点での収束から得る項別微分。ワイエルシュトラスの M 判定法、`x ^ n` の各点収束と一様収束しないこと。ラグランジュ剰余項、指数・正弦・余弦のマクローリン級数、正弦の5次近似の誤差評価 |
 | [5巻15章 微分方程式](../原稿/5巻/15_微分方程式の入口.md) | [DifferentialEquations.lean](DifferentialEquations.lean) | §15.2・15.3 の比例型と積分因子による一階線形方程式の解の表示。§15.4 の単振動でエネルギーが一定になり、初期値から正弦・余弦の係数が定まること |
-| [5巻16章 多変数](../原稿/5巻/16_多変数.md) | [MultivariableCalculus.lean](MultivariableCalculus.lean) | 偏微分できても連続でない例、二階全微分の対称性、長方形でのフビニ、ガウス積分、平面の変数変換と極座標のヤコビアン |
+| [5巻16章 多変数](../原稿/5巻/16_多変数.md) | [MultivariableCalculus.lean](MultivariableCalculus.lean) | 偏微分できても連続でない例、二階全微分の対称性、長方形でのフビニ、ガウス積分、平面の変数変換と極座標のヤコビアン。ガウス積分の値は mathlib の定理を使い、本文の同心円による挟みうちは対象外 |
 | [6巻1章 場合の数](../原稿/6巻/01_場合の数.md) | [Counting.lean](Counting.lean) | 和と積の法則、順列と定理1.1 の組合せの公式、重複順列と重複組合せ。鳩の巣原理、二つと三つの有限集合の包除原理 |
 | [6巻2章 そもそも確率とは](../原稿/6巻/02_そもそも確率とは.md) | [FiniteProbability.lean](FiniteProbability.lean) · [Counting.lean](Counting.lean) | 有限一様分布での事象の確率、有限分布の確率の範囲・余事象・加法定理。365日一様のモデルで22人と23人の誕生日の一致確率を計算 |
 | [6巻3章 条件付き確率とベイズ](../原稿/6巻/03_条件付き確率とベイズ.md) | [FiniteProbability.lean](FiniteProbability.lean) | 有限分布での条件付けと乗法定理、独立性と条件付き確率の関係。定理3.1・3.2 の全確率とベイズ、サイコロの例。モンティ・ホール問題で常に選び直す戦略の当選確率と、司会者が公平に選ぶ場合の扉3を開けた後の条件付き当選確率 |
@@ -106,7 +110,7 @@
 | [9巻6章 P と NP](../原稿/9巻/06_PとNP.md) | [TwoSat.lean](TwoSat.lean) | §6.6 の 2-SAT の判定条件。含意グラフのどの強連結成分も変数とその否定を同時に含まないことと、充足する割当てが存在することの同値 |
 | [9巻7章 浮動小数点の罠](../原稿/9巻/07_浮動小数点の罠.md) | [FloatingPointRounding.lean](FloatingPointRounding.lean) | 中間を偶数側に取る最近接丸めと間隔の半分の絶対誤差上界。倍精度の該当する間隔で計算した 0.1 + 0.2 の不一致と足し算の非結合性 |
 | [9巻8章 暗号と数論](../原稿/9巻/08_暗号と数論.md) | [RsaArithmetic.lean](RsaArithmetic.lean) | 定理8.1 の RSA の合同式。メッセージが素因数の倍数である場合を含め、二つの素数を法とする結果を中国剰余定理で結ぶ |
-| [9巻9章 乱数と乱択アルゴリズム](../原稿/9巻/09_乱数と乱択アルゴリズム.md) | [RandomizedMethods.lean](RandomizedMethods.lean) · [ProbabilityLimitLaws.lean](ProbabilityLimitLaws.lean) | 線形合同法の列がやがて周期的になり、周期が法以下になること。独立同分布・有限分散の標本平均の分散と誤差確率の上界 |
+| [9巻9章 乱数と乱択アルゴリズム](../原稿/9巻/09_乱数と乱択アルゴリズム.md) | [RandomizedMethods.lean](RandomizedMethods.lean) · [ProbabilityLimitLaws.lean](ProbabilityLimitLaws.lean) | 線形合同法の列がやがて周期的になり、周期が法以下になること。独立同分布・有限分散の標本平均の分散と誤差確率の上界。3-SAT のランダムウォークの解析は対象外 |
 | [9巻10章 結び](../原稿/9巻/10_結び.md) | [NaturalNumbers.lean](NaturalNumbers.lean) · [DecimalCompleteness.lean](DecimalCompleteness.lean) · [Euler.lean](Euler.lean) · [DiscreteComputing.lean](DiscreteComputing.lean) | 振り返りに登場する自然数の加法、小数の完備性、オイラーの等式、停止性問題の決定不能性 |
 | [EX巻1章 問題を分解する](../原稿/EX/01_問題を分解する.md) | [NaturalNumbers.lean](NaturalNumbers.lean) · [ArcComparison.lean](ArcComparison.lean) · [Euler.lean](Euler.lean) | 再帰定義からの 1 + 1 = 2、弧長による π と複素指数級数からのオイラーの等式 |
 | [EX巻2章 具体例で手を動かす](../原稿/EX/02_具体例で手を動かす.md) | [ProofExamples.lean](ProofExamples.lean) · [IntegralCalculus.lean](IntegralCalculus.lean) | 30031 の素因数、素数を与える二次式の40例と反例、フェルマー数の反例、二乗の積分 |
@@ -133,7 +137,9 @@
 
 ポアンカレ円板では、原点と同一直線上に並ばない二点について境界と直交する円の中心を二元一次方程式から一意に求めます。原点と同一直線上に並ぶ異なる二点には、そのような円はありません。線素の保存は円板内の点を原点へ移すメビウス変換で確認しています。双曲幾何の公理系全体、ジラールの面積公式、ガウス・ボネの定理は未形式化です。
 
-長方形の面積には、非負性と辺に平行な切断での加法性、単位正方形の面積が1であることを仮定します。有理数の辺で求めた値から実数の辺の場合を挟みます。三角形の面積は行列式の絶対値の半分で表し、垂線の足からの距離を高さとして計算します。角柱と角錐の体積では断面積の式を仮定し、後者は面積が頂点からの距離の二乗に比例する場合の積分を検証しています。
+長方形の面積には、非負性と辺に平行な切断での加法性、単位正方形の面積が1であることを仮定します。有理数の辺で求めた値から実数の辺の場合を挟みます。三角形の面積は行列式の絶対値の半分で表し、垂線の足からの距離を高さとして計算します。
+
+2巻5章と5巻11章の角柱では定数関数 `B`、角錐では頂点からの距離 `x` に対して `B(x/h)²` を高さ方向に積分します。円と球でも切り口の式から始めます。図形からその式を導く段階と、積分値が図形の面積や体積に一致することの証明は、この検証の範囲外です。
 
 多項式の除法の一意性は、二つの余りの差の次数を除数の次数と比べて示します。有理根定理では標準の既約分数との対応を使います。アイゼンシュタインの判定では係数の最大公約数をくくり出した後に mathlib の判定とガウスの補題を使います。対称式の基本定理と代数学の基本定理も mathlib の結果を使います。カルダノの形式化では、補助二次方程式の平方根を与えたとき、三次方程式の解と条件を満たす二つの三乗根の和が同値であることを示します。
 
