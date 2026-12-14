@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="337" viewBox="0 0 600 337" role="img" aria-labelledby="title">
+<title id="title">角 θ から見て、向かいの辺が a、隣の辺が b、斜辺が c。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="337" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M71,270 L486,270 L486,36 L71,270" stroke="none" stroke-width="2.5" fill="#dbefe8"/>
+<path d="M134,270 A63,63 0 0 0 125.88,239.06 L71,270 Z" stroke="none" stroke-width="0" fill="#f8e5d8"/>
+<path d="M134,270 A63,63 0 0 0 125.88,239.06" stroke="#b84325" stroke-width="3" fill="none"/>
+<path d="M71,270 L486,270" stroke="#08776c" stroke-width="4" fill="none"/>
+<path d="M486,270 L486,36" stroke="#445d9a" stroke-width="4" fill="none"/>
+<path d="M71,270 L486,36" stroke="#243d3c" stroke-width="3.5" fill="none"/>
+<path d="M466,270 L466,250 L486,250" stroke="#829791" stroke-width="2" fill="none"/>
+<circle cx="71" cy="270" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="486" cy="270" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="486" cy="36" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="160" y="246" fill="#b84325" font-size="28">θ</text>
+<text class="note" x="280" y="304" fill="#08776c" font-size="23">b　隣辺</text>
+<text class="note" x="539" y="152" fill="#445d9a" font-size="23">a　対辺</text>
+<text class="note" x="249" y="127" fill="#243d3c" font-size="23">c　斜辺</text>
+</g>
+</svg>

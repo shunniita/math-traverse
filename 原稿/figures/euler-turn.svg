@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380" role="img" aria-labelledby="title">
+<title id="title">複素数平面の単位円で、偏角 θ の点は 1 から i を通って反時計回りに半周し、−1 に着く。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="380" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M42,237 L558,237" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M545,242.59 L558,237 L545,231.41 L545,242.59" stroke="#829791" stroke-width="1" fill="#829791"/>
+<path d="M300,347 L300,20" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M305.59,33 L300,20 L294.41,33 L305.59,33" stroke="#829791" stroke-width="1" fill="#829791"/>
+<path d="M491,237 A191,191 0 0 0 109,237" stroke="#08776c" stroke-width="4.7" fill="none"/>
+<path d="M468.29,129.98 L450.51,119.41 L455.07,139.58 L468.29,129.98" stroke="#08776c" stroke-width="1" fill="#08776c"/>
+<path d="M162.83,92.23 L155.85,111.69 L174.78,103.37 L162.83,92.23" stroke="#08776c" stroke-width="1" fill="#08776c"/>
+<path d="M300,237 L417.59,86.49" stroke="#b84325" stroke-width="3" fill="none"/>
+<path d="M351,237 A51,51 0 0 0 331.4,196.81 L300,237 Z" stroke="none" stroke-width="0" fill="#f8e5d8"/>
+<path d="M351,237 A51,51 0 0 0 331.4,196.81" stroke="#b84325" stroke-width="2.7" fill="none"/>
+<text x="367.41" y="204.12" fill="#b84325" font-size="28">θ</text>
+<text x="448" y="69" fill="#b84325" font-size="28">e<tspan dy="-11" font-size="20">iθ</tspan></text>
+<text x="357" y="23" fill="#243d3c" font-size="24">θ <tspan font-style="normal">=</tspan> π<tspan font-style="normal">/</tspan><tspan font-style="normal">2</tspan></text>
+<circle cx="300" cy="237" r="6" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="417.59" cy="86.49" r="6" stroke="#fffefa" stroke-width="1.6" fill="#b84325"/>
+<circle cx="491" cy="237" r="6" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<circle cx="109" cy="237" r="6" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<circle cx="300" cy="46" r="6" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<text x="281" y="260" fill="#243d3c" font-size="26">O</text>
+<text x="283" y="29" fill="#08776c" font-size="29">i</text>
+<text x="109" y="268" fill="#08776c" font-size="29"><tspan font-style="normal">−1</tspan></text>
+<text x="109" y="315" fill="#243d3c" font-size="25">θ <tspan font-style="normal">=</tspan> π</text>
+<text x="491" y="268" fill="#08776c" font-size="29"><tspan font-style="normal">1</tspan></text>
+<text x="491" y="315" fill="#243d3c" font-size="25">θ <tspan font-style="normal">=</tspan> <tspan font-style="normal">0</tspan></text>
+</g>
+</svg>

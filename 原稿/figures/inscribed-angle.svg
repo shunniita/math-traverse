@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="439" viewBox="0 0 600 439" role="img" aria-labelledby="title">
+<title id="title">直径 PQ で円周角 APB を二つに分ける。弧 AB の中心角は円周角の二倍。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="439" fill="#fffefa"/>
+<g transform="translate(0 13)" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="300" cy="205" r="175" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M255.9,232.56 A52,52 0 0 0 342.07,235.56 L300,205 Z" stroke="none" stroke-width="0" fill="#f8e5d8"/>
+<path d="M255.9,232.56 A52,52 0 0 0 342.07,235.56" stroke="#b84325" stroke-width="3" fill="none"/>
+<path d="M233.82,89 A57,57 0 0 0 286.99,82.94 L254.71,35.96 Z" stroke="none" stroke-width="0" fill="#e3e9f5"/>
+<path d="M233.82,89 A57,57 0 0 0 286.99,82.94" stroke="#445d9a" stroke-width="3" fill="none"/>
+<path d="M151.59,297.74 L254.71,35.96 L441.58,307.86" stroke="#243d3c" stroke-width="2.5" fill="none"/>
+<path d="M151.59,297.74 L300,205 L441.58,307.86" stroke="#b84325" stroke-width="2.6" fill="none"/>
+<path d="M254.71,35.96 L345.29,374.04" stroke="#829791" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<path d="M151.59,297.74 A175,175 0 0 0 441.58,307.86" stroke="#08776c" stroke-width="5" fill="none"/>
+<circle cx="151.59" cy="297.74" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="130.59" y="311.74" fill="#243d3c" font-size="26">A</text>
+<circle cx="441.58" cy="307.86" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="464.58" y="319.86" fill="#243d3c" font-size="26">B</text>
+<circle cx="300" cy="205" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="321" y="189" fill="#243d3c" font-size="26">O</text>
+<circle cx="254.71" cy="35.96" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="236.71" y="14.96" fill="#243d3c" font-size="26">P</text>
+<circle cx="345.29" cy="374.04" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="354.29" y="397.04" fill="#243d3c" font-size="26">Q</text>
+<text x="249" y="135" fill="#445d9a" font-size="26">α</text>
+<text x="268" y="278" fill="#b84325" font-size="26"><tspan font-style="normal">2</tspan>α</text>
+<text x="301" y="135" fill="#445d9a" font-size="26">β</text>
+<text x="352" y="276" fill="#b84325" font-size="26"><tspan font-style="normal">2</tspan>β</text>
+</g>
+</svg>

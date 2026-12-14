@@ -1,6 +1,8 @@
 ## Node.js dependencies:
 node_modules/
 build/
+/.lake/
+/.lake.*/
 
 ## Core latex/pdflatex auxiliary files:
 *.aux

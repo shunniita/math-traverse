@@ -2,6 +2,9 @@
   const book = JSON.parse(document.getElementById('book-data').textContent);
   const pages = new Map(book.map(page => [page.id, page]));
   const sections = new Map(book.flatMap(page => page.headings.map(h => [h.id, page.id])));
+  for (const page of book) {
+    for (const anchor of page.anchors ?? []) sections.set(anchor, page.id);
+  }
   const main = document.getElementById('reading');
   const sidebar = document.getElementById('sidebar');
   const menu = document.getElementById('menu-toggle');
