@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="453" viewBox="0 0 600 453" role="img" aria-labelledby="title">
+<title id="title">点 P は単位円の左上にある。横座標の余弦は負で、縦座標の正弦は正。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="453" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="306" cy="226" r="188" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M306,226 L212,63.19 L212,226 L306,226" stroke="none" stroke-width="2.5" fill="#dbefe8"/>
+<path d="M54,226 L547,226" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M306,434 L306,17" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M534,231.59 L547,226 L534,220.41 L534,231.59" stroke="#829791" stroke-width="1" fill="#829791"/>
+<path d="M311.59,30 L306,17 L300.41,30 L311.59,30" stroke="#829791" stroke-width="1" fill="#829791"/>
+<text x="564" y="226" fill="#243d3c" font-size="24">x</text>
+<text x="325" y="21" fill="#243d3c" font-size="24">y</text>
+<path d="M366,226 A60,60 0 0 0 276,174.04" stroke="#b84325" stroke-width="3" fill="none"/>
+<path d="M286.44,161.48 L276,174.04 L292.29,172.98 L286.44,161.48" stroke="#b84325" stroke-width="1" fill="#b84325"/>
+<path d="M212,63.19 L306,226" stroke="#243d3c" stroke-width="3" fill="none"/>
+<path d="M306,226 L212,226" stroke="#08776c" stroke-width="5" fill="none"/>
+<path d="M212,226 L212,63.19" stroke="#445d9a" stroke-width="5" fill="none"/>
+<path d="M212,213 L225,213 L225,226" stroke="#829791" stroke-width="2" fill="none"/>
+<text x="365.71" y="168.34" fill="#b84325" font-size="28">θ</text>
+<text x="327" y="249" fill="#243d3c" font-size="26">O</text>
+<text x="188" y="52.19" fill="#243d3c" font-size="26">P</text>
+<text x="279" y="132.59" fill="#243d3c" font-size="26"><tspan font-style="normal">1</tspan></text>
+<text x="212" y="257" fill="#08776c" font-size="25"><tspan font-style="normal">cos</tspan> θ</text>
+<text x="168" y="144.59" fill="#445d9a" font-size="25"><tspan font-style="normal">sin</tspan> θ</text>
+<text x="515" y="250" fill="#243d3c" font-size="26"><tspan font-style="normal">1</tspan></text>
+<text x="91" y="250" fill="#243d3c" font-size="26"><tspan font-style="normal">−1</tspan></text>
+<circle cx="306" cy="226" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="212" cy="63.19" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="212" cy="226" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+</g>
+</svg>

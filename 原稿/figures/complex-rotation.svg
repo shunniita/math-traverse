@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="403" viewBox="0 0 600 403" role="img" aria-labelledby="title">
+<title id="title">原点 O を中心に、点 z を反時計回りに直角だけ回転すると点 iz に移る。両点は原点から等距離にある。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="403" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M34,316 L545,316" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M274,372 L274,29" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M532,321.59 L545,316 L532,310.41 L532,321.59" stroke="#829791" stroke-width="1" fill="#829791"/>
+<path d="M279.59,42 L274,29 L268.41,42 L279.59,42" stroke="#829791" stroke-width="1" fill="#829791"/>
+<text x="562" y="316" fill="#243d3c" font-size="24"><tspan font-style="normal">Re</tspan></text>
+<text x="304" y="33" fill="#243d3c" font-size="24"><tspan font-style="normal">Im</tspan></text>
+<path d="M481,200 A237.28674636397204,237.28674636397204 0 0 0 158,109" stroke="#829791" stroke-width="1.8" fill="none"/>
+<path d="M481,316 L481,200 L274,200" stroke="#829791" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M331,316 A57,57 0 0 0 323.72,288.13 L274,316 Z" stroke="none" stroke-width="0" fill="#dbefe8"/>
+<path d="M331,316 A57,57 0 0 0 323.72,288.13" stroke="#08776c" stroke-width="2.5" fill="none"/>
+<path d="M395.26,248.05 A139,139 0 0 0 206.05,194.74" stroke="#b84325" stroke-width="3.4" fill="none"/>
+<path d="M216.65,182.32 L206.05,194.74 L222.35,193.89 L216.65,182.32" stroke="#b84325" stroke-width="1" fill="#b84325"/>
+<path d="M274,316 L481,200" stroke="#08776c" stroke-width="3.5" fill="none"/>
+<path d="M469.74,214.69 L481,200 L462.6,201.93 L469.74,214.69" stroke="#08776c" stroke-width="1" fill="#08776c"/>
+<path d="M274,316 L158,109" stroke="#445d9a" stroke-width="3.5" fill="none"/>
+<path d="M172.69,120.26 L158,109 L159.93,127.4 L172.69,120.26" stroke="#445d9a" stroke-width="1" fill="#445d9a"/>
+<text x="351.41" y="295.79" fill="#08776c" font-size="26">θ</text>
+<text class="note" x="316.22" y="155.46" fill="#b84325" font-size="23">90°</text>
+<text x="488" y="171" fill="#08776c" font-size="25">z <tspan font-style="normal">=</tspan> a <tspan font-style="normal">+</tspan> bi</text>
+<text x="141" y="82" fill="#445d9a" font-size="28">iz</text>
+<text x="481" y="342" fill="#243d3c" font-size="26">a</text>
+<text x="254" y="200" fill="#243d3c" font-size="26">b</text>
+<text x="253" y="339" fill="#243d3c" font-size="26">O</text>
+<text x="433.97" y="250.64" fill="#08776c" font-size="26">r</text>
+<circle cx="274" cy="316" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+</g>
+</svg>

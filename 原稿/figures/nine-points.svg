@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="451" viewBox="0 0 600 451" role="img" aria-labelledby="title">
+<title id="title">三辺の中点を丸、垂線の足を四角、垂心と頂点の中点をひし形で示す。九点は中心 N の円に並ぶ。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="451" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M184,42 L50,340 L550,340 L184,42" stroke="#243d3c" stroke-width="2.8" fill="none"/>
+<path d="M184,42 L184,340" stroke="#829791" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<path d="M50,340 L249.33,95.19" stroke="#829791" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<path d="M550,340 L134.1,152.98" stroke="#829791" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<circle cx="242" cy="224.36" r="129.37" stroke="#08776c" stroke-width="3.7" fill="none"/>
+<path d="M150,102.71 L175,106.71" stroke="#445d9a" stroke-width="1.5" fill="none"/>
+<path d="M184,108.71 L300,340" stroke="#08776c" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+<circle cx="300" cy="340" r="7.3" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<circle cx="367" cy="191" r="7.3" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<circle cx="117" cy="191" r="7.3" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<path d="M178,334 L190,334 L190,346 L178,346 L178,334" stroke="#fffefa" stroke-width="1.4" fill="#b84325"/>
+<path d="M243.33,89.19 L255.33,89.19 L255.33,101.19 L243.33,101.19 L243.33,89.19" stroke="#fffefa" stroke-width="1.4" fill="#b84325"/>
+<path d="M128.1,146.98 L140.1,146.98 L140.1,158.98 L128.1,158.98 L128.1,146.98" stroke="#fffefa" stroke-width="1.4" fill="#b84325"/>
+<path d="M192,108.71 L184,116.71 L176,108.71 L184,100.71 L192,108.71" stroke="#fffefa" stroke-width="1.4" fill="#445d9a"/>
+<path d="M125,257.71 L117,265.71 L109,257.71 L117,249.71 L125,257.71" stroke="#fffefa" stroke-width="1.4" fill="#445d9a"/>
+<path d="M375,257.71 L367,265.71 L359,257.71 L367,249.71 L375,257.71" stroke="#fffefa" stroke-width="1.4" fill="#445d9a"/>
+<circle cx="184" cy="42" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="181" y="19" fill="#243d3c" font-size="26">A</text>
+<circle cx="50" cy="340" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="29" y="349" fill="#243d3c" font-size="26">B</text>
+<circle cx="550" cy="340" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="571" y="349" fill="#243d3c" font-size="26">C</text>
+<circle cx="184" cy="175.42" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="162" y="162.42" fill="#243d3c" font-size="26">H</text>
+<circle cx="242" cy="224.36" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="263" y="218.36" fill="#243d3c" font-size="26">N</text>
+<text x="181" y="364" fill="#243d3c" font-size="26">D</text>
+<text x="314" y="363" fill="#243d3c" font-size="26">M</text>
+<text x="138" y="99.71" fill="#243d3c" font-size="26">L</text>
+<circle cx="49" cy="414" r="7.3" stroke="#fffefa" stroke-width="1.6" fill="#08776c"/>
+<text class="note" x="110" y="414" fill="#243d3c" font-size="21">辺の中点</text>
+<path d="M212,408 L224,408 L224,420 L212,420 L212,408" stroke="#fffefa" stroke-width="1.4" fill="#b84325"/>
+<text class="note" x="280" y="414" fill="#243d3c" font-size="21">垂線の足</text>
+<path d="M391,414 L383,422 L375,414 L383,406 L391,414" stroke="#fffefa" stroke-width="1.4" fill="#445d9a"/>
+<text class="note" x="481" y="414" fill="#243d3c" font-size="21">頂点と H の中点</text>
+</g>
+</svg>

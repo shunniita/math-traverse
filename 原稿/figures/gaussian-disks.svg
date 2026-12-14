@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="472" viewBox="0 0 600 472" role="img" aria-labelledby="title">
+<title id="title">一辺 2R の正方形の内側に半径 R の円板があり、四つの頂点は半径 √2 R の円の上にある。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="472" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="290" cy="232" r="196.58" stroke="#445d9a" stroke-width="2.8" fill="#eef1fa"/>
+<path d="M151,93 L429,93 L429,371 L151,371 L151,93" stroke="#243d3c" stroke-width="2.8" fill="#fffefa"/>
+<circle cx="290" cy="232" r="139" stroke="#08776c" stroke-width="3.3" fill="#dbefe8"/>
+<path d="M290,232 L429,232" stroke="#08776c" stroke-width="3" fill="none"/>
+<path d="M290,232 L429,93" stroke="#445d9a" stroke-width="3" fill="none"/>
+<path d="M415,232 L415,218 L429,218" stroke="#829791" stroke-width="2" fill="none"/>
+<circle cx="290" cy="232" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="429" cy="232" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<circle cx="429" cy="93" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="271" y="252" fill="#243d3c" font-size="26">O</text>
+<text x="359.5" y="256" fill="#08776c" font-size="26">R</text>
+<text x="340.5" y="145.5" fill="#445d9a" font-size="25"><tspan font-style="normal">√</tspan><tspan font-style="normal">2</tspan> R</text>
+<path d="M151,391 L151,458" stroke="#829791" stroke-width="1.5" fill="none"/>
+<path d="M429,391 L429,458" stroke="#829791" stroke-width="1.5" fill="none"/>
+<path d="M151,446 L429,446" stroke="#243d3c" stroke-width="1.7" fill="none"/>
+<path d="M164,440.41 L151,446 L164,451.59 L164,440.41" stroke="#243d3c" stroke-width="1" fill="#243d3c"/>
+<path d="M416,451.59 L429,446 L416,440.41 L416,451.59" stroke="#243d3c" stroke-width="1" fill="#243d3c"/>
+<text x="290" y="446" fill="#243d3c" font-size="26"><tspan font-style="normal">2</tspan>R</text>
+</g>
+</svg>

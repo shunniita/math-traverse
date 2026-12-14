@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="493" viewBox="0 0 600 493" role="img" aria-labelledby="title">
+<title id="title">単位円の弧 AP を、内側の弦 AP と外側の接線折れ線 ATP が挟む。P から OA に下ろした垂線の足は H。直線 OP と接線 AT の交点は Q。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="493" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M77,408 L453,408 L453,57.37 L77,408" stroke="#243d3c" stroke-width="2.5" fill="none"/>
+<path d="M77,408 L453,259.89" stroke="#829791" stroke-width="1.9" fill="none" stroke-dasharray="7 6"/>
+<path d="M351.99,151.57 L453,408" stroke="#445d9a" stroke-width="2.5" fill="none" stroke-dasharray="6 5"/>
+<path d="M351.99,408 L351.99,151.57" stroke="#445d9a" stroke-width="3.5" fill="none"/>
+<path d="M453,408 A376,376 0 0 0 351.99,151.57" stroke="#08776c" stroke-width="4.4" fill="none"/>
+<path d="M351.99,151.57 L453,259.89 L453,408" stroke="#b84325" stroke-width="3.7" fill="none"/>
+<path d="M351.99,394 L337.99,394 L337.99,408" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M453,394 L439,394 L439,408" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M341.75,161.12 L351.3,171.36 L361.54,161.81" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M141,408 A64,64 0 0 0 123.81,364.35" stroke="#243d3c" stroke-width="2.1" fill="none"/>
+<text x="166.64" y="387.3" fill="#243d3c" font-size="26">x</text>
+<circle cx="77" cy="408" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="56" y="422" fill="#243d3c" font-size="26">O</text>
+<circle cx="351.99" cy="408" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="351.99" y="432" fill="#243d3c" font-size="26">H</text>
+<circle cx="453" cy="408" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="457" y="434" fill="#243d3c" font-size="26">A</text>
+<circle cx="453" cy="57.37" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="468" y="37.37" fill="#243d3c" font-size="26">Q</text>
+<circle cx="351.99" cy="151.57" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="345.99" y="125.57" fill="#243d3c" font-size="26">P</text>
+<circle cx="453" cy="259.89" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="477" y="259.89" fill="#243d3c" font-size="26">T</text>
+<text x="306.99" y="279.78" fill="#445d9a" font-size="26"><tspan font-style="normal">sin</tspan> x</text>
+<path d="M77 452v9H453v-9 M492 57.37h10V408h-10" stroke="#607e79" stroke-width="2" fill="none"/>
+<text x="265" y="461" fill="#243d3c" font-size="26"><tspan font-style="normal">1</tspan></text>
+<text x="548" y="229" fill="#243d3c" font-size="26"><tspan font-style="normal">tan</tspan> x</text>
+<path d="M461,333.94 L445,333.94" stroke="#b84325" stroke-width="2.6" fill="none"/>
+<path d="M396.64,211.19 L408.35,200.27" stroke="#b84325" stroke-width="2.6" fill="none"/>
+</g>
+</svg>

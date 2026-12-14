@@ -34,6 +34,9 @@ h1 { font-size:1.9em; line-height:1.65; letter-spacing:.02em; margin:25px 0 32px
 h2 { font-size:1.35em; line-height:1.8; margin:65px 0 25px; padding-bottom:13px; border-bottom:1px solid var(--line); }
 h3 { font-size:1.1em; margin:36px 0 17px; }
 p { margin:1.35em 0; }
+article p:has(> img) { margin:2em auto; max-width:600px; text-align:center; break-inside:avoid; }
+article p > img { display:block; width:100%; height:auto; margin:0 auto; }
+article p > img + em { display:block; margin-top:.65em; font: .86em/1.7 "Yu Gothic UI",sans-serif; color:var(--ink); text-wrap:balance; }
 strong { font-weight:700; }
 li { margin:.4em 0; }
 ul,ol { padding-left:1.65em; }

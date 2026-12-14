@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="307" viewBox="0 0 600 307" role="img" aria-labelledby="title">
+<title id="title">弧 AB の途中に点 P を加え、一つの弦 AB を二本の線分 AP と PB に置き換える。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="307" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M54.3,212.73 L218.11,59.97 L545.7,212.73" stroke="none" stroke-width="2.5" fill="#dbefe8"/>
+<path d="M545.7,212.73 A265,265 0 0 0 54.3,212.73" stroke="#08776c" stroke-width="3.6" fill="none"/>
+<path d="M54.3,212.73 L545.7,212.73" stroke="#829791" stroke-width="2.5" fill="none" stroke-dasharray="8 7"/>
+<path d="M54.3,212.73 L218.11,59.97 L545.7,212.73" stroke="#b84325" stroke-width="3.7" fill="none"/>
+<circle cx="54.3" cy="212.73" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="30.3" y="220.73" fill="#243d3c" font-size="26">A</text>
+<circle cx="218.11" cy="59.97" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="215.11" y="34.97" fill="#243d3c" font-size="26">P</text>
+<circle cx="545.7" cy="212.73" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="569.7" y="220.73" fill="#243d3c" font-size="26">B</text>
+<text x="300" y="256" fill="#243d3c" font-size="28">AP <tspan font-style="normal">+</tspan> PB <tspan font-style="normal">≥</tspan> AB</text>
+</g>
+</svg>

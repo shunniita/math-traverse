@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="215" viewBox="0 0 600 215" role="img" aria-labelledby="title">
+<title id="title">線分 OH を六等分すると、外心 O は 0、重心 G は 2、九点円の中心 N は 3、垂心 H は 6 の位置にある。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="215" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M36,101 L564,101" stroke="#829791" stroke-width="1.8" fill="none"/>
+<path d="M66,101 L144,101" stroke="#08776c" stroke-width="4" fill="none"/>
+<path d="M144,101 L222,101" stroke="#08776c" stroke-width="4" fill="none"/>
+<path d="M222,101 L300,101" stroke="#b84325" stroke-width="4" fill="none"/>
+<path d="M300,101 L378,101" stroke="#445d9a" stroke-width="4" fill="none"/>
+<path d="M378,101 L456,101" stroke="#445d9a" stroke-width="4" fill="none"/>
+<path d="M456,101 L534,101" stroke="#445d9a" stroke-width="4" fill="none"/>
+<path d="M66,93 L66,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="66" y="133" fill="#243d3c" font-size="21">0</text>
+<path d="M144,93 L144,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="144" y="133" fill="#243d3c" font-size="21">1</text>
+<path d="M222,93 L222,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="222" y="133" fill="#243d3c" font-size="21">2</text>
+<path d="M300,93 L300,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="300" y="133" fill="#243d3c" font-size="21">3</text>
+<path d="M378,93 L378,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="378" y="133" fill="#243d3c" font-size="21">4</text>
+<path d="M456,93 L456,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="456" y="133" fill="#243d3c" font-size="21">5</text>
+<path d="M534,93 L534,109" stroke="#243d3c" stroke-width="1.8" fill="none"/>
+<text class="note" x="534" y="133" fill="#243d3c" font-size="21">6</text>
+<circle cx="66" cy="101" r="6.3" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="66" y="73" fill="#243d3c" font-size="28">O</text>
+<text class="note" x="66" y="174" fill="#243d3c" font-size="20">外心</text>
+<circle cx="222" cy="101" r="6.3" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="222" y="73" fill="#243d3c" font-size="28">G</text>
+<text class="note" x="222" y="174" fill="#243d3c" font-size="20">重心</text>
+<circle cx="300" cy="101" r="6.3" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="300" y="73" fill="#243d3c" font-size="28">N</text>
+<text class="note" x="300" y="174" fill="#243d3c" font-size="20">九点円の<tspan x="300" dy="24">中心</tspan></text>
+<circle cx="534" cy="101" r="6.3" stroke="#fffefa" stroke-width="1.6" fill="#243d3c"/>
+<text x="534" y="73" fill="#243d3c" font-size="28">H</text>
+<text class="note" x="534" y="174" fill="#243d3c" font-size="20">垂心</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="390" viewBox="0 0 600 390" role="img" aria-labelledby="title">
+<title id="title">領域 D は連続な二つのグラフに挟まれている。横座標 x で切ると、下端は φ(x)、上端は ψ(x)。</title>
+<style>
+  text { font-family:Georgia,"Times New Roman",serif; font-style:italic; text-anchor:middle; dominant-baseline:central; paint-order:stroke; stroke:#fffefa; stroke-width:5px }
+  .note { font-family:"Yu Gothic UI","Hiragino Sans",sans-serif; font-style:normal; font-weight:500 }
+</style>
+<rect width="600" height="390" fill="#fffefa"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M30,323 L552,323" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M64,356 L64,25" stroke="#829791" stroke-width="2" fill="none"/>
+<path d="M539,328.59 L552,323 L539,317.41 L539,328.59" stroke="#829791" stroke-width="1" fill="#829791"/>
+<path d="M69.59,38 L64,25 L58.41,38 L69.59,38" stroke="#829791" stroke-width="1" fill="#829791"/>
+<text x="569" y="323" fill="#243d3c" font-size="24">x</text>
+<text x="83" y="29" fill="#243d3c" font-size="24">y</text>
+<path d="M118 144 C240 10 326 164 477 80 L477 224 C326 198 240 333 118 245 Z" stroke="none" stroke-width="0" fill="#dbefe8"/>
+<path d="M118,144 L118,245" stroke="#243d3c" stroke-width="2.5" fill="none"/>
+<path d="M477,80 L477,224" stroke="#243d3c" stroke-width="2.5" fill="none"/>
+<path d="M118 144 C240 10 326 164 477 80" stroke="#08776c" stroke-width="3.6" fill="none"/>
+<path d="M118 245 C240 333 326 198 477 224" stroke="#445d9a" stroke-width="3.6" fill="none"/>
+<path d="M118,245 L118,323" stroke="#829791" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+<path d="M477,224 L477,323" stroke="#829791" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+<path d="M286.62,257.75 L286.62,323" stroke="#829791" stroke-width="1.8" fill="none" stroke-dasharray="5 5"/>
+<path d="M286.62,93.25 L286.62,257.75" stroke="#b84325" stroke-width="5" fill="none"/>
+<circle cx="286.62" cy="93.25" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#b84325"/>
+<circle cx="286.62" cy="257.75" r="5.2" stroke="#fffefa" stroke-width="1.6" fill="#b84325"/>
+<path d="M118,318 L118,329" stroke="#243d3c" stroke-width="2" fill="none"/>
+<text x="118" y="352" fill="#243d3c" font-size="26">a</text>
+<path d="M477,318 L477,329" stroke="#243d3c" stroke-width="2" fill="none"/>
+<text x="477" y="352" fill="#243d3c" font-size="26">b</text>
+<path d="M286.62,318 L286.62,329" stroke="#243d3c" stroke-width="2" fill="none"/>
+<text x="286.62" y="352" fill="#243d3c" font-size="26">x</text>
+<text x="286.62" y="61.25" fill="#08776c" font-size="26">ψ(x)</text>
+<text x="286.62" y="289.75" fill="#445d9a" font-size="26">φ(x)</text>
+<text x="197" y="174" fill="#08776c" font-size="32" stroke="none">D</text>
+</g>
+</svg>

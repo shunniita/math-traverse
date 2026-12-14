@@ -42,6 +42,27 @@ const chapters = documents.filter(doc => doc.chapter);
 const chapterIds = new Set(chapters.map(doc => doc.id));
 if (chapterIds.size !== chapters.length) throw new Error('Duplicate chapter number');
 
+// Keep the Markdown illustrations usable on their own and in the single-file reader.
+const renderImage = md.renderer.rules.image;
+let figureCount = 0;
+md.renderer.rules.image = (tokens, i, options, doc, renderer) => {
+  const token = tokens[i];
+  const src = token.attrGet('src');
+  const file = path.posix.join(path.posix.dirname(doc.source), src);
+  if (!/^原稿\/figures\/[a-z0-9-]+\.svg$/.test(file) || !token.content.trim()) {
+    throw new Error('Expected a local SVG with alternative text in ' + doc.source + ': ' + src);
+  }
+  const svg = read(file);
+  const size = svg.match(/<svg\b[^>]*\bviewBox="0 0 (\d+) (\d+)"/);
+  if (!size) throw new Error('Expected a zero-origin SVG viewBox in ' + file);
+  token.attrSet('width', size[1]);
+  token.attrSet('height', size[2]);
+  const data = Buffer.from(svg).toString('base64');
+  token.attrSet('src', 'data:image/svg+xml;base64,' + data);
+  figureCount++;
+  return renderImage(tokens, i, options, doc, renderer);
+};
+
 // Link explicit chapter citations in prose, leaving code, math and Markdown links intact.
 const renderText = md.renderer.rules.text;
 md.renderer.rules.text = (tokens, i, options, doc, renderer) => {
@@ -225,7 +246,7 @@ const html = `<!doctype html>
 </body></html>`;
 fs.mkdirSync(path.join(root, 'build'), { recursive: true });
 fs.writeFileSync(path.join(root, 'build/数学縦走.html'), html);
-const report = { chapters: chapters.length, leanEntries: proofs.size, volumes: volumes.length, documents: documents.length, mathCount, mathErrors, brokenLinks, bytes: Buffer.byteLength(html) };
+const report = { chapters: chapters.length, leanEntries: proofs.size, volumes: volumes.length, documents: documents.length, figures: figureCount, mathCount, mathErrors, brokenLinks, bytes: Buffer.byteLength(html) };
 fs.writeFileSync(path.join(root, 'build/reader-report.json'), JSON.stringify(report, null, 2));
 console.log(JSON.stringify(report, null, 2));
 if (mathErrors.length || brokenLinks.length) process.exitCode = 1;
